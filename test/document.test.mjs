@@ -1,0 +1,10 @@
+import test from 'node:test';import assert from 'node:assert/strict';import {readFileSync} from 'node:fs';const fixture=name=>JSON.parse(readFileSync(new URL('../fixtures/'+name+'.json',import.meta.url)));const close=(a,b,e=1e-7)=>assert.ok(Math.abs(a-b)<=e,`${a} vs ${b}`);
+
+import {validate,nextId,allIds,style} from '../src/document/index.mjs';
+test('document: stable identities survive validation without aliasing',()=>{let d=fixture('arches'),q=validate(d);q.paths[0].segments[0].p[0][0]=999;assert.equal(d.paths[0].segments[0].p[0][0],0);assert.equal(q.paths[0].segments[0].lineage.root,'arch-a-s1')});
+test('document: duplicate identifiers are rejected across object kinds',()=>{let d=fixture('arches');d.instances[0].id=d.paths[0].id;assert.throws(()=>validate(d),/Duplicate/)});
+test('document: disconnected segments are rejected',()=>{let d=fixture('connected');d.paths[0].segments[1].p[0][0]+=1;assert.throws(()=>validate(d),/coincide/)});
+test('document: TRAP-04 closed mirrored source preserves endpoint connectivity',()=>{let d=validate(fixture('mirrored'));assert.equal(d.paths[0].closed,true);assert.deepEqual(d.paths[0].segments[0].p[0],d.paths[0].segments.at(-1).p[3]);assert.ok(d.instances[1].matrix[0]*d.instances[1].matrix[3]-d.instances[1].matrix[1]*d.instances[1].matrix[2]<0)});
+test('document: unresolvable marks and nonfinite controls are rejected',()=>{let d=fixture('arches');d.marks[0].root='missing';assert.throws(()=>validate(d),/Unresolvable/);d=fixture('arches');d.paths[0].segments[0].p[1][0]=NaN;assert.throws(()=>validate(d),/finite/)});
+test('document: source parameter ranges cannot overlap',()=>{let d=fixture('connected');d.paths[0].segments[1].lineage={root:'ribbon-s1',range:[.2,.8]};assert.throws(()=>validate(d),/Overlapping/)});
+test('document: style and identifier constraints protect source input',()=>{assert.throws(()=>style({fill:'url(https://x)'}));assert.throws(()=>style({width:0}));let ids=allIds(fixture('arches'));assert.equal(nextId('arch-a',ids),'arch-a-1');assert.equal(style({width:3}).width,3)});

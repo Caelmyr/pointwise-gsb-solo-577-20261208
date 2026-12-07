@@ -1,0 +1,122 @@
+{
+  "version": 1,
+  "paths": [
+    {
+      "id": "arch-a",
+      "name": "Arch A",
+      "closed": false,
+      "style": {
+        "stroke": "#305fd1",
+        "fill": "none",
+        "width": 2
+      },
+      "segments": [
+        {
+          "id": "arch-a-s1",
+          "p": [
+            [
+              0,
+              0
+            ],
+            [
+              26.666666666666668,
+              53.333333333333336
+            ],
+            [
+              53.333333333333336,
+              53.333333333333336
+            ],
+            [
+              80,
+              0
+            ]
+          ],
+          "lineage": {
+            "root": "arch-a-s1",
+            "range": [
+              0,
+              1
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "arch-b",
+      "name": "Arch B",
+      "closed": false,
+      "style": {
+        "stroke": "#cb6b47",
+        "fill": "none",
+        "width": 2
+      },
+      "segments": [
+        {
+          "id": "arch-b-s1",
+          "p": [
+            [
+              0,
+              0
+            ],
+            [
+              26.666666666666668,
+              40
+            ],
+            [
+              53.333333333333336,
+              40
+            ],
+            [
+              80,
+              0
+            ]
+          ],
+          "lineage": {
+            "root": "arch-b-s1",
+            "range": [
+              0,
+              1
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "instances": [
+    {
+      "id": "blue",
+      "path": "arch-a",
+      "matrix": [
+        1.4,
+        0,
+        0,
+        0.7,
+        30,
+        80
+      ],
+      "visible": true
+    },
+    {
+      "id": "clay",
+      "path": "arch-b",
+      "matrix": [
+        1,
+        0,
+        0,
+        1.2,
+        200,
+        80
+      ],
+      "visible": true
+    }
+  ],
+  "marks": [
+    {
+      "id": "crest",
+      "instance": "blue",
+      "mode": "param",
+      "root": "arch-a-s1",
+      "u": 0.5
+    }
+  ]
+}

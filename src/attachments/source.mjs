@@ -1,0 +1,2 @@
+export function sourceLocation(path,root,u){let candidates=path.segments.filter(s=>s.lineage.root===root&&u>=s.lineage.range[0]-1e-12&&u<=s.lineage.range[1]+1e-12);if(!candidates.length)throw Error('Missing source location.');let s=candidates.find(s=>u<s.lineage.range[1]-1e-12)??candidates.at(-1),[a,b]=s.lineage.range;return{segment:s.id,t:Math.max(0,Math.min(1,(u-a)/(b-a)))};}
+export function sourceReference(segment,t){const[a,b]=segment.lineage.range;return{root:segment.lineage.root,u:a+(b-a)*t};}

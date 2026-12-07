@@ -1,0 +1,68 @@
+{
+  "version": 1,
+  "paths": [
+    {
+      "id": "arch",
+      "name": "Arch",
+      "closed": false,
+      "style": {
+        "stroke": "#305fd1",
+        "fill": "none",
+        "width": 2
+      },
+      "segments": [
+        {
+          "id": "arch-s1",
+          "p": [
+            [
+              0,
+              0
+            ],
+            [
+              26.666666666666668,
+              53.333333333333336
+            ],
+            [
+              53.333333333333336,
+              53.333333333333336
+            ],
+            [
+              80,
+              0
+            ]
+          ],
+          "lineage": {
+            "root": "arch-s1",
+            "range": [
+              0,
+              1
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "instances": [
+    {
+      "id": "stretched",
+      "path": "arch",
+      "matrix": [
+        2,
+        0.2,
+        0.5,
+        0.4,
+        40,
+        90
+      ],
+      "visible": true
+    }
+  ],
+  "marks": [
+    {
+      "id": "twenty",
+      "instance": "stretched",
+      "mode": "distance",
+      "distance": 20
+    }
+  ]
+}

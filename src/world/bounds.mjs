@@ -1,0 +1,3 @@
+import {coefficients,evaluate} from '../curve/index.mjs';import {worldPath} from './transform.mjs';
+function roots(a,b,c){if(Math.abs(a)<1e-14)return Math.abs(b)<1e-14?[]:[-c/b];let d=b*b-4*a*c;if(d<0)return[];let r=Math.sqrt(d);return[(-b-r)/(2*a),(-b+r)/(2*a)];}
+export function bounds(path,instance){let pts=[];for(const s of worldPath(path,instance).segments){let ts=[0,1];for(let k=0;k<2;k++){let c=coefficients(s.p,k);ts.push(...roots(3*c[3],2*c[2],c[1]).filter(t=>t>0&&t<1))}pts.push(...ts.map(t=>evaluate(s.p,t)))}return[Math.min(...pts.map(p=>p[0])),Math.min(...pts.map(p=>p[1])),Math.max(...pts.map(p=>p[0])),Math.max(...pts.map(p=>p[1]))];}

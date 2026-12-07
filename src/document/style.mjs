@@ -1,0 +1,1 @@
+export function style(raw={}) {const s={stroke:'#305fd1',fill:'none',width:2,...raw};for(const k of ['stroke','fill'])if(!/^(none|#[0-9a-fA-F]{6})$/.test(s[k]))throw Error('Use a six-digit hex color or none.');if(!Number.isFinite(s.width)||s.width<=0||s.width>100)throw Error('Stroke width must be in (0,100].');return {stroke:s.stroke,fill:s.fill,width:s.width};}

@@ -1,0 +1,9 @@
+import test from 'node:test';import assert from 'node:assert/strict';import {readFileSync} from 'node:fs';const fixture=name=>JSON.parse(readFileSync(new URL('../fixtures/'+name+'.json',import.meta.url)));const close=(a,b,e=1e-7)=>assert.ok(Math.abs(a-b)<=e,`${a} vs ${b}`);
+
+import {nearest,pick,polynomialRoots,screen,world,fit,controlHit} from '../src/view/index.mjs';
+test('view: TRAP-05 continuous crossing pick uses real geometry and stable tie',()=>{let d=fixture('crossing'),h=pick(d,[105,105],1e-6);assert.equal(h.instance,'first');close(h.t,.5);close(h.point[0],105);close(h.distance,0);d.instances[0].visible=false;assert.equal(pick(d,[105,105],1e-6).instance,'second')});
+test('view: continuous cubic pick finds interior crest rather than a control point',()=>{let d=fixture('arches'),r=nearest(d.paths[0].segments[0].p,[40,42]);close(r.t,.5);close(r.distance,2);close(r.point[1],40)});
+test('view: polynomial roots include repeated stationary roots',()=>{let roots=polynomialRoots([.25,-1,1]);assert.ok(roots.some(x=>Math.abs(x-.5)<1e-8));let r=polynomialRoots([-.08,.66,-1.5,1]);assert.ok(r.length>=1);assert.deepEqual(polynomialRoots([0]),[])});
+test('view: viewport roundtrip and fitting leave business coordinates unchanged',()=>{let v=fit([10,20,110,70],800,400),p=[45,30],q=world(screen(p,v),v);close(q[0],p[0]);close(q[1],p[1]);assert.ok(v.scale>1)});
+test('view: handle hit tests transformed points and respects visibility',()=>{let d=fixture('arches'),h=controlHit(d,'blue',[30,80],.1);assert.equal(h.index,0);assert.equal(h.segment,'arch-a-s1');d.instances[0].visible=false;assert.equal(controlHit(d,'blue',[30,80],.1),null)});
+test('view: empty scene and stationary cubic have defined nearest results',()=>{assert.equal(pick({paths:[],instances:[],marks:[]},[0,0],1),null);let p=Array.from({length:4},()=>[3,4]),r=nearest(p,[0,0]);close(r.distance,5);assert.equal(r.t,0);assert.equal(pick(fixture('arches'),[9999,9999],1),null)});

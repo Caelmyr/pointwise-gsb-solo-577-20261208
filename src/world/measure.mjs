@@ -1,0 +1,3 @@
+import {length,atLength,evaluate} from '../curve/index.mjs';import {worldPath} from './transform.mjs';
+export function measure(path,instance){const world=worldPath(path,instance);let total=0;const parts=world.segments.map(s=>{let l=length(s.p),r={id:s.id,start:total,length:l};total+=l;return r});return{total,parts};}
+export function distancePoint(path,instance,d){let info=measure(path,instance);if(!Number.isFinite(d)||d<0||d>info.total+1e-7)throw Error('World distance lies outside the path.');let i=info.parts.findIndex((s,j)=>d<=s.start+s.length+1e-10||j===info.parts.length-1),part=info.parts[i],s=worldPath(path,instance).segments[i],t=atLength(s.p,Math.max(0,Math.min(part.length,d-part.start)));return{segment:s.id,t,point:evaluate(s.p,t),distance:d,total:info.total};}

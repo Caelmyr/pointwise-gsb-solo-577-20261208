@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "paths": [
+    {
+      "id": "ribbon",
+      "name": "Ribbon",
+      "closed": false,
+      "style": {
+        "stroke": "#305fd1",
+        "fill": "none",
+        "width": 2
+      },
+      "segments": [
+        {
+          "id": "ribbon-s1",
+          "p": [
+            [
+              0,
+              0
+            ],
+            [
+              26.666666666666668,
+              53.333333333333336
+            ],
+            [
+              53.333333333333336,
+              53.333333333333336
+            ],
+            [
+              80,
+              0
+            ]
+          ],
+          "lineage": {
+            "root": "ribbon-s1",
+            "range": [
+              0,
+              1
+            ]
+          }
+        },
+        {
+          "id": "ribbon-s2",
+          "p": [
+            [
+              80,
+              0
+            ],
+            [
+              100,
+              -30
+            ],
+            [
+              140,
+              -30
+            ],
+            [
+              160,
+              0
+            ]
+          ],
+          "lineage": {
+            "root": "ribbon-s2",
+            "range": [
+              0,
+              1
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "instances": [
+    {
+      "id": "ribbon-main",
+      "path": "ribbon",
+      "matrix": [
+        1.5,
+        0,
+        0,
+        1.5,
+        30,
+        130
+      ],
+      "visible": true
+    }
+  ],
+  "marks": []
+}

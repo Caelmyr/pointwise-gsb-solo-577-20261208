@@ -1,0 +1,10 @@
+import test from 'node:test';import assert from 'node:assert/strict';import {readFileSync} from 'node:fs';const fixture=name=>JSON.parse(readFileSync(new URL('../fixtures/'+name+'.json',import.meta.url)));const close=(a,b,e=1e-7)=>assert.ok(Math.abs(a-b)<=e,`${a} vs ${b}`);
+
+import {evaluate,derivative,secondDerivative,split,section,length,atLength,integrate} from '../src/curve/index.mjs';
+const p=[[0,0],[80/3,160/3],[160/3,160/3],[80,0]];
+test('curve: cubic endpoint midpoint and derivative are analytic',()=>{assert.deepEqual(evaluate(p,0),[0,0]);assert.deepEqual(evaluate(p,1),[80,0]);close(evaluate(p,.5)[0],40);close(evaluate(p,.5)[1],40);close(derivative(p,.5)[0],80);close(derivative(p,.5)[1],0);close(secondDerivative(p,.5)[1],-320)});
+test('curve: TRAP-01 arc length differs from the control polygon',()=>{let actual=length(p),exact=40*Math.sqrt(5)+20*Math.asinh(2),poly=p.slice(1).reduce((a,q,i)=>a+Math.hypot(q[0]-p[i][0],q[1]-p[i][1]),0);close(actual,exact);assert.ok(Math.abs(poly-actual)>10)});
+test('curve: exact de Casteljau split and section retain the true trajectory',()=>{let [a,b]=split(p,.3);for(let t of [0,.2,.5,1]){let x=evaluate(a,t),y=evaluate(p,t*.3);close(x[0],y[0]);close(x[1],y[1]);let q=evaluate(b,t),r=evaluate(p,.3+.7*t);close(q[0],r[0]);close(q[1],r[1])}let s=section(p,.2,.7);close(evaluate(s,.4)[0],evaluate(p,.4)[0])});
+test('curve: inverse arc length returns both boundaries and an interior point',()=>{assert.equal(atLength(p,0),0);assert.equal(atLength(p,length(p)),1);close(atLength(p,length(p)/2),.5);assert.throws(()=>atLength(p,-1));assert.throws(()=>atLength(p,length(p)+1))});
+test('curve: stationary paths have zero arc length without division by zero',()=>{let p=Array.from({length:4},()=>[3,4]);assert.equal(length(p),0);assert.equal(atLength(p,0),0)});
+test('curve: adaptive quadrature integrates polynomial and handles zero interval',()=>{close(integrate(t=>t*t*t*t,0,1),.2,1e-9);assert.equal(integrate(()=>10,1,1),0);assert.throws(()=>evaluate(p,1.01));assert.throws(()=>split(p,0))});

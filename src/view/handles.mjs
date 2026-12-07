@@ -1,0 +1,2 @@
+import {worldPath} from '../world/index.mjs';
+export function controlHit(doc,instanceId,point,tolerance){let i=doc.instances.find(i=>i.id===instanceId);if(!i||!i.visible)return null;let path=doc.paths.find(p=>p.id===i.path),world=worldPath(path,i),best=null;for(let s of world.segments)for(let k=0;k<4;k++){let distance=Math.hypot(s.p[k][0]-point[0],s.p[k][1]-point[1]);if(distance<=tolerance&&(!best||distance<best.distance))best={instance:i.id,path:path.id,segment:s.id,index:k,point:s.p[k],distance}}return best;}
