@@ -1,0 +1,3275 @@
+{
+  "format": "curve-loom/2",
+  "base": {
+    "version": 1,
+    "paths": [
+      {
+        "id": "warm-ring-outer",
+        "name": "warm ring outer",
+        "closed": true,
+        "style": {
+          "stroke": "none",
+          "fill": "none",
+          "width": 1
+        },
+        "segments": [
+          {
+            "id": "warm-ring-outer-s1",
+            "p": [
+              [
+                15.5,
+                6.213286740639152
+              ],
+              [
+                12.563294133545714,
+                7.430622803000864
+              ],
+              [
+                9.801709689850972,
+                8.879303161313015
+              ],
+              [
+                8.020758683726783,
+                11.62345010860825
+              ]
+            ],
+            "lineage": {
+              "root": "warm-ring-outer-trace",
+              "range": [
+                0,
+                0.125
+              ]
+            }
+          },
+          {
+            "id": "warm-ring-outer-s2",
+            "p": [
+              [
+                8.020758683726783,
+                11.62345010860825
+              ],
+              [
+                5.706695043201999,
+                13.990774583844138
+              ],
+              [
+                6.143685830174407,
+                17.50656824875933
+              ],
+              [
+                6.230428409098268,
+                20.537803874730724
+              ]
+            ],
+            "lineage": {
+              "root": "warm-ring-outer-trace",
+              "range": [
+                0.125,
+                0.25
+              ]
+            }
+          },
+          {
+            "id": "warm-ring-outer-s3",
+            "p": [
+              [
+                6.230428409098268,
+                20.537803874730724
+              ],
+              [
+                6.68514714023305,
+                23.805352740986823
+              ],
+              [
+                9.115208773881704,
+                26.034431701048405
+              ],
+              [
+                11.564271851930371,
+                27.977016365117926
+              ]
+            ],
+            "lineage": {
+              "root": "warm-ring-outer-trace",
+              "range": [
+                0.25,
+                0.375
+              ]
+            }
+          },
+          {
+            "id": "warm-ring-outer-s4",
+            "p": [
+              [
+                11.564271851930371,
+                27.977016365117926
+              ],
+              [
+                13.924478465594786,
+                30.27003874941252
+              ],
+              [
+                17.47692481489727,
+                29.77884963255583
+              ],
+              [
+                20.49531087751061,
+                29.801369850464173
+              ]
+            ],
+            "lineage": {
+              "root": "warm-ring-outer-trace",
+              "range": [
+                0.375,
+                0.5
+              ]
+            }
+          },
+          {
+            "id": "warm-ring-outer-s5",
+            "p": [
+              [
+                20.49531087751061,
+                29.801369850464173
+              ],
+              [
+                23.631031005437293,
+                29.19354880027744
+              ],
+              [
+                26.154110458065226,
+                27.050749904804306
+              ],
+              [
+                27.98421796533582,
+                24.51602979462379
+              ]
+            ],
+            "lineage": {
+              "root": "warm-ring-outer-trace",
+              "range": [
+                0.5,
+                0.625
+              ]
+            }
+          },
+          {
+            "id": "warm-ring-outer-s6",
+            "p": [
+              [
+                27.98421796533582,
+                24.51602979462379
+              ],
+              [
+                29.956542617396174,
+                22.046863213677977
+              ],
+              [
+                30.02498107397907,
+                18.593416626579952
+              ],
+              [
+                29.834377042589253,
+                15.55188726947531
+              ]
+            ],
+            "lineage": {
+              "root": "warm-ring-outer-trace",
+              "range": [
+                0.625,
+                0.75
+              ]
+            }
+          },
+          {
+            "id": "warm-ring-outer-s7",
+            "p": [
+              [
+                29.834377042589253,
+                15.55188726947531
+              ],
+              [
+                28.990186271589096,
+                12.416236656556734
+              ],
+              [
+                26.96351455732476,
+                10.055914534502554
+              ],
+              [
+                24.523054246713652,
+                8.005588510616231
+              ]
+            ],
+            "lineage": {
+              "root": "warm-ring-outer-trace",
+              "range": [
+                0.75,
+                0.875
+              ]
+            }
+          },
+          {
+            "id": "warm-ring-outer-s8",
+            "p": [
+              [
+                24.523054246713652,
+                8.005588510616231
+              ],
+              [
+                21.76963982892505,
+                6.246928244797895
+              ],
+              [
+                18.691973808574282,
+                5.93122479413448
+              ],
+              [
+                15.5,
+                6.213286740639152
+              ]
+            ],
+            "lineage": {
+              "root": "warm-ring-outer-trace",
+              "range": [
+                0.875,
+                1
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "warm-ring-hole-1",
+        "name": "warm ring hole 1",
+        "closed": true,
+        "style": {
+          "stroke": "none",
+          "fill": "none",
+          "width": 1
+        },
+        "segments": [
+          {
+            "id": "warm-ring-hole-1-s1",
+            "p": [
+              [
+                16.5,
+                13.125766873453902
+              ],
+              [
+                14.108938002771518,
+                14.32983113662929
+              ],
+              [
+                12.557791187757436,
+                16.722442179517795
+              ],
+              [
+                13.184456616368303,
+                19.429570380393393
+              ]
+            ],
+            "lineage": {
+              "root": "warm-ring-hole-1-trace",
+              "range": [
+                0,
+                0.25
+              ]
+            }
+          },
+          {
+            "id": "warm-ring-hole-1-s2",
+            "p": [
+              [
+                13.184456616368303,
+                19.429570380393393
+              ],
+              [
+                14.226612825690395,
+                21.935266523338715
+              ],
+              [
+                16.84037116653946,
+                23.233730161559308
+              ],
+              [
+                19.486609125958466,
+                22.6639344180601
+              ]
+            ],
+            "lineage": {
+              "root": "warm-ring-hole-1-trace",
+              "range": [
+                0.25,
+                0.5
+              ]
+            }
+          },
+          {
+            "id": "warm-ring-hole-1-s3",
+            "p": [
+              [
+                19.486609125958466,
+                22.6639344180601
+              ],
+              [
+                22.007871855595567,
+                21.684113131699863
+              ],
+              [
+                23.444048174902488,
+                19.09592766639572
+              ],
+              [
+                22.771005196335434,
+                16.455417610873713
+              ]
+            ],
+            "lineage": {
+              "root": "warm-ring-hole-1-trace",
+              "range": [
+                0.5,
+                0.75
+              ]
+            }
+          },
+          {
+            "id": "warm-ring-hole-1-s4",
+            "p": [
+              [
+                22.771005196335434,
+                16.455417610873713
+              ],
+              [
+                21.605052580799203,
+                14.051913586291318
+              ],
+              [
+                19.209805250065678,
+                12.473035663853064
+              ],
+              [
+                16.5,
+                13.125766873453902
+              ]
+            ],
+            "lineage": {
+              "root": "warm-ring-hole-1-trace",
+              "range": [
+                0.75,
+                1
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "leaf-outer",
+        "name": "leaf outer",
+        "closed": true,
+        "style": {
+          "stroke": "none",
+          "fill": "none",
+          "width": 1
+        },
+        "segments": [
+          {
+            "id": "leaf-outer-s1",
+            "p": [
+              [
+                13.5,
+                41.28767122837477
+              ],
+              [
+                10.755259524873901,
+                42.55035911923113
+              ],
+              [
+                8.540091579164551,
+                44.453142551299585
+              ],
+              [
+                6.764315981830314,
+                46.88702053116773
+              ]
+            ],
+            "lineage": {
+              "root": "leaf-outer-trace",
+              "range": [
+                0,
+                0.125
+              ]
+            }
+          },
+          {
+            "id": "leaf-outer-s2",
+            "p": [
+              [
+                6.764315981830314,
+                46.88702053116773
+              ],
+              [
+                5.463686826437087,
+                49.36372923759296
+              ],
+              [
+                6.4861451527176435,
+                52.741000862341416
+              ],
+              [
+                6.06095803522505,
+                55.55708147907742
+              ]
+            ],
+            "lineage": {
+              "root": "leaf-outer-trace",
+              "range": [
+                0.125,
+                0.25
+              ]
+            }
+          },
+          {
+            "id": "leaf-outer-s3",
+            "p": [
+              [
+                6.06095803522505,
+                55.55708147907742
+              ],
+              [
+                4.504920995833706,
+                59.94458665092075
+              ],
+              [
+                8.937733453376488,
+                59.06016715355834
+              ],
+              [
+                11.722733809249231,
+                59
+              ]
+            ],
+            "lineage": {
+              "root": "leaf-outer-trace",
+              "range": [
+                0.25,
+                0.375
+              ]
+            }
+          },
+          {
+            "id": "leaf-outer-s4",
+            "p": [
+              [
+                11.722733809249231,
+                59
+              ],
+              [
+                14.68053059914021,
+                59.00000000000001
+              ],
+              [
+                17.63832738903128,
+                58.99999999999998
+              ],
+              [
+                20.59612417892226,
+                59
+              ]
+            ],
+            "lineage": {
+              "root": "leaf-outer-trace",
+              "range": [
+                0.375,
+                0.5
+              ]
+            }
+          },
+          {
+            "id": "leaf-outer-s5",
+            "p": [
+              [
+                20.59612417892226,
+                59
+              ],
+              [
+                23.59604727945439,
+                59.35563142760959
+              ],
+              [
+                27.017701639000038,
+                59.33564768520526
+              ],
+              [
+                27.332538911407575,
+                55.52596473930557
+              ]
+            ],
+            "lineage": {
+              "root": "leaf-outer-trace",
+              "range": [
+                0.5,
+                0.625
+              ]
+            }
+          },
+          {
+            "id": "leaf-outer-s6",
+            "p": [
+              [
+                27.332538911407575,
+                55.52596473930557
+              ],
+              [
+                27.691275817804637,
+                52.81428015418128
+              ],
+              [
+                30.71102653932365,
+                49.83611042703586
+              ],
+              [
+                29.2677362829202,
+                47.27042141108138
+              ]
+            ],
+            "lineage": {
+              "root": "leaf-outer-trace",
+              "range": [
+                0.625,
+                0.75
+              ]
+            }
+          },
+          {
+            "id": "leaf-outer-s7",
+            "p": [
+              [
+                29.2677362829202,
+                47.27042141108138
+              ],
+              [
+                27.313863510519283,
+                45.030298327238526
+              ],
+              [
+                24.89679096051925,
+                43.264034456452286
+              ],
+              [
+                22.22705507936181,
+                42.002709946450636
+              ]
+            ],
+            "lineage": {
+              "root": "leaf-outer-trace",
+              "range": [
+                0.75,
+                0.875
+              ]
+            }
+          },
+          {
+            "id": "leaf-outer-s8",
+            "p": [
+              [
+                22.22705507936181,
+                42.002709946450636
+              ],
+              [
+                19.35891112640857,
+                41.14812306396259
+              ],
+              [
+                16.469096351689572,
+                40.62025507910334
+              ],
+              [
+                13.5,
+                41.28767122837477
+              ]
+            ],
+            "lineage": {
+              "root": "leaf-outer-trace",
+              "range": [
+                0.875,
+                1
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "blue-cross-edge-1",
+        "name": "blue cross edge 1",
+        "closed": false,
+        "style": {
+          "stroke": "#2559c0",
+          "fill": "none",
+          "width": 4,
+          "linecap": "round",
+          "linejoin": "round"
+        },
+        "segments": [
+          {
+            "id": "blue-cross-edge-1-s1",
+            "p": [
+              [
+                48,
+                18
+              ],
+              [
+                44.699999999999996,
+                17.999999999999993
+              ],
+              [
+                41.40000000000002,
+                18.000000000000004
+              ],
+              [
+                38.10000000000001,
+                18
+              ]
+            ],
+            "lineage": {
+              "root": "blue-cross-edge-1-trace",
+              "range": [
+                0,
+                1
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "blue-cross-edge-2",
+        "name": "blue cross edge 2",
+        "closed": false,
+        "style": {
+          "stroke": "#2559c0",
+          "fill": "none",
+          "width": 4,
+          "linecap": "round",
+          "linejoin": "round"
+        },
+        "segments": [
+          {
+            "id": "blue-cross-edge-2-s1",
+            "p": [
+              [
+                48,
+                18
+              ],
+              [
+                48.00000000000002,
+                13.699999999999998
+              ],
+              [
+                47.999999999999964,
+                9.400000000000007
+              ],
+              [
+                48,
+                5.100000000000007
+              ]
+            ],
+            "lineage": {
+              "root": "blue-cross-edge-2-trace",
+              "range": [
+                0,
+                1
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "blue-cross-edge-3",
+        "name": "blue cross edge 3",
+        "closed": false,
+        "style": {
+          "stroke": "#2559c0",
+          "fill": "none",
+          "width": 4,
+          "linecap": "round",
+          "linejoin": "round"
+        },
+        "segments": [
+          {
+            "id": "blue-cross-edge-3-s1",
+            "p": [
+              [
+                48,
+                18
+              ],
+              [
+                51.63333333333336,
+                17.999999999999982
+              ],
+              [
+                55.26666666666669,
+                18.000000000000018
+              ],
+              [
+                58.89999999999999,
+                18
+              ]
+            ],
+            "lineage": {
+              "root": "blue-cross-edge-3-trace",
+              "range": [
+                0,
+                1
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "blue-cross-edge-4",
+        "name": "blue cross edge 4",
+        "closed": false,
+        "style": {
+          "stroke": "#2559c0",
+          "fill": "none",
+          "width": 4,
+          "linecap": "round",
+          "linejoin": "round"
+        },
+        "segments": [
+          {
+            "id": "blue-cross-edge-4-s1",
+            "p": [
+              [
+                48,
+                18
+              ],
+              [
+                48,
+                23.3
+              ],
+              [
+                48,
+                28.6
+              ],
+              [
+                47.99999999999999,
+                33.89999999999999
+              ]
+            ],
+            "lineage": {
+              "root": "blue-cross-edge-4-trace",
+              "range": [
+                0,
+                1
+              ]
+            }
+          }
+        ]
+      }
+    ],
+    "instances": [
+      {
+        "id": "warm-ring-outer-inst",
+        "path": "warm-ring-outer",
+        "matrix": [
+          1,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        "visible": true
+      },
+      {
+        "id": "warm-ring-hole-1-inst",
+        "path": "warm-ring-hole-1",
+        "matrix": [
+          1,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        "visible": true
+      },
+      {
+        "id": "leaf-outer-inst",
+        "path": "leaf-outer",
+        "matrix": [
+          1,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        "visible": true
+      },
+      {
+        "id": "blue-cross-edge-1-inst",
+        "path": "blue-cross-edge-1",
+        "matrix": [
+          1,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        "visible": true
+      },
+      {
+        "id": "blue-cross-edge-2-inst",
+        "path": "blue-cross-edge-2",
+        "matrix": [
+          1,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        "visible": true
+      },
+      {
+        "id": "blue-cross-edge-3-inst",
+        "path": "blue-cross-edge-3",
+        "matrix": [
+          1,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        "visible": true
+      },
+      {
+        "id": "blue-cross-edge-4-inst",
+        "path": "blue-cross-edge-4",
+        "matrix": [
+          1,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        "visible": true
+      }
+    ],
+    "marks": [],
+    "compounds": [
+      {
+        "id": "warm-ring-compound",
+        "objectId": "warm-ring",
+        "seedId": "warm-ring",
+        "rule": "evenodd",
+        "opacity": 0.8,
+        "color": null,
+        "gradient": {
+          "id": "warm-ring-gradient",
+          "x1": 8.579863900253063,
+          "y1": 13.3363149076137,
+          "x2": 27.373128594063374,
+          "y2": 22.753197167392308,
+          "space": "sRGB",
+          "stops": [
+            {
+              "offset": 0,
+              "color": [
+                207,
+                93,
+                45
+              ]
+            },
+            {
+              "offset": 0.5,
+              "color": [
+                221,
+                128,
+                56
+              ]
+            },
+            {
+              "offset": 1,
+              "color": [
+                234,
+                154,
+                66
+              ]
+            }
+          ]
+        },
+        "contours": [
+          {
+            "pathId": "warm-ring-outer",
+            "role": "outer"
+          },
+          {
+            "pathId": "warm-ring-hole-1",
+            "role": "hole"
+          }
+        ]
+      },
+      {
+        "id": "leaf-compound",
+        "objectId": "leaf",
+        "seedId": "leaf",
+        "rule": "evenodd",
+        "opacity": 0.9019607843137255,
+        "color": null,
+        "gradient": {
+          "id": "leaf-gradient",
+          "x1": 10.065228697906981,
+          "y1": 45.01926279790122,
+          "x2": 24.598627875174344,
+          "y2": 57.187869733883105,
+          "space": "sRGB",
+          "stops": [
+            {
+              "offset": 0,
+              "color": [
+                102,
+                160,
+                88
+              ]
+            },
+            {
+              "offset": 0.5,
+              "color": [
+                134,
+                176,
+                91
+              ]
+            },
+            {
+              "offset": 1,
+              "color": [
+                159,
+                191,
+                94
+              ]
+            }
+          ]
+        },
+        "contours": [
+          {
+            "pathId": "leaf-outer",
+            "role": "outer"
+          }
+        ]
+      }
+    ],
+    "junctions": [
+      {
+        "id": "blue-cross-junction",
+        "objectId": "blue-cross",
+        "seedId": "blue-cross",
+        "point": [
+          48,
+          18
+        ],
+        "links": [
+          {
+            "pathId": "blue-cross-edge-1",
+            "end": "start"
+          },
+          {
+            "pathId": "blue-cross-edge-2",
+            "end": "start"
+          },
+          {
+            "pathId": "blue-cross-edge-3",
+            "end": "start"
+          },
+          {
+            "pathId": "blue-cross-edge-4",
+            "end": "start"
+          }
+        ]
+      }
+    ],
+    "links": [
+      {
+        "pathId": "warm-ring-outer",
+        "objectId": "warm-ring",
+        "seedId": "warm-ring",
+        "role": "outer",
+        "seedAt": [
+          18,
+          8
+        ]
+      },
+      {
+        "pathId": "warm-ring-hole-1",
+        "objectId": "warm-ring",
+        "seedId": "warm-ring",
+        "role": "hole",
+        "seedAt": [
+          18,
+          8
+        ]
+      },
+      {
+        "pathId": "leaf-outer",
+        "objectId": "leaf",
+        "seedId": "leaf",
+        "role": "outer",
+        "seedAt": [
+          16,
+          51
+        ]
+      },
+      {
+        "pathId": "blue-cross-edge-1",
+        "objectId": "blue-cross",
+        "seedId": "blue-cross",
+        "role": "stroke-edge",
+        "seedAt": [
+          48,
+          18
+        ]
+      },
+      {
+        "pathId": "blue-cross-edge-2",
+        "objectId": "blue-cross",
+        "seedId": "blue-cross",
+        "role": "stroke-edge",
+        "seedAt": [
+          48,
+          18
+        ]
+      },
+      {
+        "pathId": "blue-cross-edge-3",
+        "objectId": "blue-cross",
+        "seedId": "blue-cross",
+        "role": "stroke-edge",
+        "seedAt": [
+          48,
+          18
+        ]
+      },
+      {
+        "pathId": "blue-cross-edge-4",
+        "objectId": "blue-cross",
+        "seedId": "blue-cross",
+        "role": "stroke-edge",
+        "seedAt": [
+          48,
+          18
+        ]
+      }
+    ]
+  },
+  "commands": [
+    {
+      "op": "moveNode",
+      "junction": "blue-cross-junction",
+      "point": [
+        53.99999629187068,
+        14.000001917443747
+      ]
+    },
+    {
+      "op": "style",
+      "path": "blue-cross-edge-1",
+      "style": {
+        "stroke": "#2559c0",
+        "width": 7.5,
+        "fill": "none"
+      }
+    }
+  ],
+  "cursor": 1,
+  "workshop": {
+    "source": {
+      "width": 64,
+      "height": 64,
+      "pngDataUrl": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAYAAACqaXHeAAAAAXNSR0IArs4c6QAACOpJREFUeF7tW3twVNUZ/x7nboIdnBGS0qEInTZ2IEGxjqYVCSRWlD6tQjbZNBAQEcZHSalWYRibERooA9qm2I5GawLaALb80ZmOrbJA0Rp5hLZTUqYttcqYOFXbTseJA4bs6Xzn3Lt71d1NstlsbibJTLg5u/f1/X6/73XOAWGM/+AYtx/GARitCiiqPrQEETbL+2sNG8/sqfhFJraMWgUURQ53IkCxAQDgL2faykvGFACXRQ5rv8F/byvPiMyMLvrT0is+FmO9kEO8AAlmsEMFwADI/DYznMUQH/qf6j1wdUPHe5mwMpBrRgSAzsriSb15vFwTLCYH85ARSBGQQkD5JTkSkDniOWT4pQqplhnrX/rvQIwazDk5B6BjSXEZOdSoGSawQ2CMdwiAAGQsCiAl/wCwcseMgIg9SPDApza83D4YA/s7N6cAHPtGcS2HoF7YRUdYRyBmQCVGu+yLseyqgcQdBCQAMkcDxPbp9724pz/DBvp9zgB45auzvuzk40OGYYcBFAI7Yqwwbxk3SkD/GO1YFIECklWKUrxx6trDvxmokenOywkAx79y2acp5OwBBYQiewcT8k7t+wYc4yIe+4KPxAXGPmIVnnr3wdeHCkJuALh51jZkuJ7yhG7LvKcEMSg+TuL7cQUI+QYMAFQMBPr5T9z9uw2BB+DIl4oKL8p3nhPWre+Lf1tmZczi+0xH2Ik1x2DCG2IQhfqmsYOrkWCeDYRuZpA/WcCTDAGx3nPnF126rv0/QwFh2BVw9GszIyqPvpPwfRvtJbgJ8xqxtaSp48fJjPhn43X1iFArvo+uAuRoAqOMFW/9+KpoRqWr97xhB+D4LcVPkoI5nu+baO/mfXTwRMmPTq5JxaAGwNe3zXuUCEqZhHkbD0yKJATN1DFlVXR1oBVw4tbiFymPJogCvLxvwCAACPGdsx85cSydAa9tnT+XQ7rJGs02MAoYJjvQu4W3RyuSXW+aHMCHAGHWUABKeq2G0xr0g/7GKWUpfDJcchQUcrK8T/kTKmZu+/276V7wzcaywgv58JwEQFMfiPFeQETsLbg9em1SAHxNTtYBSNI4pQagquQldCjfn/fRYQliMJHybrz0kfRB7I2dX5yMF3p/a31f6NcmhaKtC96bvOLA/BEBQMOpM3vKL/eenRqAmtm/QgenmkBmytxEzc8Ed312e8fRdAx17Zg/FxQ0eb4v8rfpUDIDnJ28PHprKhcAwC2IUJR1BWg43adx46t7F+zvF4A/1F7+MDk4P1neR0XHZv7g+J3pguCbPyx7FBSXmkpQjBf3NxWhBiSOFix/4f6hGDjsWeCPdbPDqOi7whh4ed/f8Sl4puiKGU0YfrbPb4jeV8ldXW+tJdI1kvdNBejVAeiW0IyNlyw7EGchEyCGHYBTS4unx/Kd/V7eNwHMrenjPYCis8D66d4+fkUpZpXfdw0h1jLTdBvwLAAGROP79gioby6oO9iVieE5qwPkQX++48qfoMLSFP1+0po/Wd43FaHpCMUdqH1S3Qv3DMV4uXbYFSAP+euaOZ/sVfQsKwql6ve9mj+e56Vu+EjetyUxMZ13EG+ZuOz5t0YFAPKSnd+6ahEp3GwYTNPv+/P8h/O+YZ4RYgT3FdZFDw3V+JwpwHvRv91bWhPD2LpE/5+835eGx8v7SNrGABP9UULC9kkroqNvQsQD4cz6q68D5i1AeFGqft/m+UTN73aDPQTwwOSV0dE7JeaB8OqGz0+JObiRFF6bqt/3531S3N6n9eYpq6L/yobs/ffISRBM9dKvff8LVyHzNUBQgojTmKlAZA4IbxNTFxCc4hCeKLzt4MlsG57TNDhcL5+N+46oArJhwFDvMQ7ASC6NDZW9bFw/5hUw5leH7f4A3ARatgd8cJprMArLaHV4MA8I+rnjAASdoeF+v3EFZIpww6EG1dV1+nPO++g4Tt+/L5lW8o+GioYLmd5vpK4btAJqH6+eq1hXO4w3McFEhShNHyiGGAOcZcLjCvX+TZVtRwBl/1KwfwYMQOSxxTOVo7ay1qWOTIwggCMrxDLf7876OtIOg13+ItRdSlHbhYuLmoKsjAEBEH48vNhh3K5A54nxdqEXZc3E/MpiiTJguH8jms/MmKEzpFX9uq+3dgZRC/0CUNVctUwhbGHUGBLmQeSOoECbJW8ZG+ZdUNj3uYCEqMFh6gXQD0/rOb8z/KFp9JEGJS0Alc2V14cAd5n9UMK8y6ph3pW9gOEu/dujsO8uhnjqSIzxp3ct2rVppI32Pz8lAFWPVX2GGX7NoC/2ZC9Gq4/4vChBlKHjoJgYIGN3KtyOrdsww87VN+xqDAoIKQGINFf9TKFelPB56+9x5iX6m6VvMIx7nxu/l+9kPdGnCO888x3ijpU3tO4IAggpAah9ItytmEBBDOzRbnMxPi+MkjAus77ajOVGAoKMhXkvJkgmNJ+7CpBZYmbsvK2idWGgAah7srpbdsFZv3aNttt8ZKkwnvqkDrDG+hj3fW8VkVgglexApL+3onx3c6ABWPlUuFsY9vK9J3M2zFtGjRJMTCBT8xg3cI03SvAzb7KDySI6D9+fU1PR9k6gAbijtbr7A8y7Od+4gd/nvRjg5n5vKdzdGmSygl0ZcusCpPa68pbFQTBe3iFlDFjTKi7gRnO3yPF82wa8BPMmunvMC9Pu+aYOAFkhQlla9PYJ1C9d0Lov8ADcszvS7fm2RH9h3vNnrxKMFz9ufYBuZvBHf7Mxwq0UEaEHzsWuXHbT7p7AA7D26eruZDW+v/aP53fjFm5PEI/22srfM97GgH3fLGupD4rxaV3g289Eum3E99f4VsbxXG+U4UZ5tys0UT5eDforQ/m/PbRk6YKnXh4VANz780i39Xnr63HmvYrOdQvxcVvzu3WAN/Yzb2IBvlNT1jIHA9YipwyC9++tMVnARHy30bH53DJsdsv48rtZGvTGYrwX/RN1wBOReS0PBon9tC6wfm+kezA1vijFpEC3YpQ6wEuBohAH9MIl84LXEvfbDgeNsWy/zzgA2UZ0tN1vXAGjjbFsv+//Adq/KV/7XEulAAAAAElFTkSuQmCC",
+      "name": "sample-64.png"
+    },
+    "seeds": {
+      "fill_seeds": [
+        {
+          "id": "warm-ring",
+          "at": [
+            18,
+            8
+          ]
+        },
+        {
+          "id": "leaf",
+          "at": [
+            16,
+            51
+          ]
+        }
+      ],
+      "stroke_seeds": [
+        {
+          "id": "blue-cross",
+          "at": [
+            48,
+            18
+          ]
+        }
+      ]
+    },
+    "tolerance": 0.16,
+    "limits": {
+      "geometry": 0.8,
+      "nodes": 80,
+      "rms": 0.025
+    },
+    "adoptedId": "fine",
+    "drafts": {
+      "light": {
+        "doc": {
+          "version": 1,
+          "paths": [
+            {
+              "id": "warm-ring-outer",
+              "name": "warm ring outer",
+              "closed": true,
+              "segments": [
+                {
+                  "id": "warm-ring-outer-s1",
+                  "p": [
+                    [
+                      15.5,
+                      6.213286740639152
+                    ],
+                    [
+                      9.435297564981575,
+                      8.087860358580524
+                    ],
+                    [
+                      4.739209333947331,
+                      14.009297037207864
+                    ],
+                    [
+                      6.230428409098268,
+                      20.537803874730724
+                    ]
+                  ],
+                  "lineage": {
+                    "root": "warm-ring-outer-trace",
+                    "range": [
+                      0,
+                      0.25
+                    ]
+                  }
+                },
+                {
+                  "id": "warm-ring-outer-s2",
+                  "p": [
+                    [
+                      6.230428409098268,
+                      20.537803874730724
+                    ],
+                    [
+                      7.609055807255039,
+                      26.763761625949464
+                    ],
+                    [
+                      14.20073275902688,
+                      31.063231282233158
+                    ],
+                    [
+                      20.49531087751061,
+                      29.801369850464173
+                    ]
+                  ],
+                  "lineage": {
+                    "root": "warm-ring-outer-trace",
+                    "range": [
+                      0.25,
+                      0.5
+                    ]
+                  }
+                },
+                {
+                  "id": "warm-ring-outer-s3",
+                  "p": [
+                    [
+                      20.49531087751061,
+                      29.801369850464173
+                    ],
+                    [
+                      26.78064976635379,
+                      28.43748864597429
+                    ],
+                    [
+                      30.983959095683648,
+                      21.85496930430287
+                    ],
+                    [
+                      29.834377042589253,
+                      15.55188726947531
+                    ]
+                  ],
+                  "lineage": {
+                    "root": "warm-ring-outer-trace",
+                    "range": [
+                      0.5,
+                      0.75
+                    ]
+                  }
+                },
+                {
+                  "id": "warm-ring-outer-s4",
+                  "p": [
+                    [
+                      29.834377042589253,
+                      15.55188726947531
+                    ],
+                    [
+                      28.19064074988396,
+                      9.390912820169241
+                    ],
+                    [
+                      21.874321533788162,
+                      5.0338080183013485
+                    ],
+                    [
+                      15.5,
+                      6.213286740639152
+                    ]
+                  ],
+                  "lineage": {
+                    "root": "warm-ring-outer-trace",
+                    "range": [
+                      0.75,
+                      1
+                    ]
+                  }
+                }
+              ],
+              "style": {
+                "stroke": "none",
+                "fill": "none",
+                "width": 1
+              }
+            },
+            {
+              "id": "warm-ring-hole-1",
+              "name": "warm ring hole 1",
+              "closed": true,
+              "segments": [
+                {
+                  "id": "warm-ring-hole-1-s1",
+                  "p": [
+                    [
+                      16.5,
+                      13.125766873453902
+                    ],
+                    [
+                      13.2067157711414,
+                      14.491512319157367
+                    ],
+                    [
+                      11.759267464555153,
+                      19.04500732164119
+                    ],
+                    [
+                      14.648202978047001,
+                      21.531111882675763
+                    ]
+                  ],
+                  "lineage": {
+                    "root": "warm-ring-hole-1-trace",
+                    "range": [
+                      0,
+                      0.3333333333333333
+                    ]
+                  }
+                },
+                {
+                  "id": "warm-ring-hole-1-s2",
+                  "p": [
+                    [
+                      14.648202978047001,
+                      21.531111882675763
+                    ],
+                    [
+                      17.25274393414876,
+                      24.005628604161558
+                    ],
+                    [
+                      22.133892220477644,
+                      22.54315686264141
+                    ],
+                    [
+                      22.801369850464173,
+                      19.024771494243687
+                    ]
+                  ],
+                  "lineage": {
+                    "root": "warm-ring-hole-1-trace",
+                    "range": [
+                      0.3333333333333333,
+                      0.6666666666666666
+                    ]
+                  }
+                },
+                {
+                  "id": "warm-ring-hole-1-s3",
+                  "p": [
+                    [
+                      22.801369850464173,
+                      19.024771494243687
+                    ],
+                    [
+                      23.63266650010901,
+                      15.468000738370879
+                    ],
+                    [
+                      19.96159371189015,
+                      12.19380760256626
+                    ],
+                    [
+                      16.5,
+                      13.125766873453902
+                    ]
+                  ],
+                  "lineage": {
+                    "root": "warm-ring-hole-1-trace",
+                    "range": [
+                      0.6666666666666666,
+                      1
+                    ]
+                  }
+                }
+              ],
+              "style": {
+                "stroke": "none",
+                "fill": "none",
+                "width": 1
+              }
+            },
+            {
+              "id": "leaf-outer",
+              "name": "leaf outer",
+              "closed": true,
+              "segments": [
+                {
+                  "id": "leaf-outer-s1",
+                  "p": [
+                    [
+                      13.5,
+                      41.28767122837477
+                    ],
+                    [
+                      10.3634841919307,
+                      43.0641311293665
+                    ],
+                    [
+                      5.971720494735952,
+                      45.604553955208104
+                    ],
+                    [
+                      6.183464188970774,
+                      49.64275652660375
+                    ]
+                  ],
+                  "lineage": {
+                    "root": "leaf-outer-trace",
+                    "range": [
+                      0,
+                      0.16666666666666666
+                    ]
+                  }
+                },
+                {
+                  "id": "leaf-outer-s2",
+                  "p": [
+                    [
+                      6.183464188970774,
+                      49.64275652660375
+                    ],
+                    [
+                      7.072276652998628,
+                      52.575246716019485
+                    ],
+                    [
+                      3.555326418258866,
+                      59.93118811098971
+                    ],
+                    [
+                      8.764937019358221,
+                      59
+                    ]
+                  ],
+                  "lineage": {
+                    "root": "leaf-outer-trace",
+                    "range": [
+                      0.16666666666666666,
+                      0.3333333333333333
+                    ]
+                  }
+                },
+                {
+                  "id": "leaf-outer-s3",
+                  "p": [
+                    [
+                      8.764937019358221,
+                      59
+                    ],
+                    [
+                      12.70866607254624,
+                      59.00000000000001
+                    ],
+                    [
+                      16.652395125734238,
+                      58.99999999999998
+                    ],
+                    [
+                      20.59612417892226,
+                      59
+                    ]
+                  ],
+                  "lineage": {
+                    "root": "leaf-outer-trace",
+                    "range": [
+                      0.3333333333333333,
+                      0.5
+                    ]
+                  }
+                },
+                {
+                  "id": "leaf-outer-s4",
+                  "p": [
+                    [
+                      20.59612417892226,
+                      59
+                    ],
+                    [
+                      25.38184605434886,
+                      60.500596435539464
+                    ],
+                    [
+                      27.565692397307664,
+                      56.95226574208123
+                    ],
+                    [
+                      28.34250372579852,
+                      52.74594083221739
+                    ]
+                  ],
+                  "lineage": {
+                    "root": "leaf-outer-trace",
+                    "range": [
+                      0.5,
+                      0.6666666666666666
+                    ]
+                  }
+                },
+                {
+                  "id": "leaf-outer-s5",
+                  "p": [
+                    [
+                      28.34250372579852,
+                      52.74594083221739
+                    ],
+                    [
+                      31.450100357969177,
+                      48.86396455176606
+                    ],
+                    [
+                      28.467682274315724,
+                      45.297464271782154
+                    ],
+                    [
+                      24.781966902419512,
+                      43.467078414767286
+                    ]
+                  ],
+                  "lineage": {
+                    "root": "leaf-outer-trace",
+                    "range": [
+                      0.6666666666666666,
+                      0.8333333333333334
+                    ]
+                  }
+                },
+                {
+                  "id": "leaf-outer-s6",
+                  "p": [
+                    [
+                      24.781966902419512,
+                      43.467078414767286
+                    ],
+                    [
+                      21.550605653818483,
+                      41.182083145584635
+                    ],
+                    [
+                      17.349618320656116,
+                      40.57434180177533
+                    ],
+                    [
+                      13.5,
+                      41.28767122837477
+                    ]
+                  ],
+                  "lineage": {
+                    "root": "leaf-outer-trace",
+                    "range": [
+                      0.8333333333333334,
+                      1
+                    ]
+                  }
+                }
+              ],
+              "style": {
+                "stroke": "none",
+                "fill": "none",
+                "width": 1
+              }
+            },
+            {
+              "id": "blue-cross-edge-1",
+              "name": "blue cross edge 1",
+              "closed": false,
+              "segments": [
+                {
+                  "id": "blue-cross-edge-1-s1",
+                  "p": [
+                    [
+                      48,
+                      18
+                    ],
+                    [
+                      44.699999999999996,
+                      17.999999999999993
+                    ],
+                    [
+                      41.40000000000002,
+                      18.000000000000004
+                    ],
+                    [
+                      38.10000000000001,
+                      18
+                    ]
+                  ],
+                  "lineage": {
+                    "root": "blue-cross-edge-1-trace",
+                    "range": [
+                      0,
+                      1
+                    ]
+                  }
+                }
+              ],
+              "style": {
+                "stroke": "#2559c0",
+                "fill": "none",
+                "width": 4,
+                "linecap": "round",
+                "linejoin": "round"
+              }
+            },
+            {
+              "id": "blue-cross-edge-2",
+              "name": "blue cross edge 2",
+              "closed": false,
+              "segments": [
+                {
+                  "id": "blue-cross-edge-2-s1",
+                  "p": [
+                    [
+                      48,
+                      18
+                    ],
+                    [
+                      48.00000000000002,
+                      13.699999999999998
+                    ],
+                    [
+                      47.999999999999964,
+                      9.400000000000007
+                    ],
+                    [
+                      48,
+                      5.100000000000007
+                    ]
+                  ],
+                  "lineage": {
+                    "root": "blue-cross-edge-2-trace",
+                    "range": [
+                      0,
+                      1
+                    ]
+                  }
+                }
+              ],
+              "style": {
+                "stroke": "#2559c0",
+                "fill": "none",
+                "width": 4,
+                "linecap": "round",
+                "linejoin": "round"
+              }
+            },
+            {
+              "id": "blue-cross-edge-3",
+              "name": "blue cross edge 3",
+              "closed": false,
+              "segments": [
+                {
+                  "id": "blue-cross-edge-3-s1",
+                  "p": [
+                    [
+                      48,
+                      18
+                    ],
+                    [
+                      51.63333333333336,
+                      17.999999999999982
+                    ],
+                    [
+                      55.26666666666669,
+                      18.000000000000018
+                    ],
+                    [
+                      58.89999999999999,
+                      18
+                    ]
+                  ],
+                  "lineage": {
+                    "root": "blue-cross-edge-3-trace",
+                    "range": [
+                      0,
+                      1
+                    ]
+                  }
+                }
+              ],
+              "style": {
+                "stroke": "#2559c0",
+                "fill": "none",
+                "width": 4,
+                "linecap": "round",
+                "linejoin": "round"
+              }
+            },
+            {
+              "id": "blue-cross-edge-4",
+              "name": "blue cross edge 4",
+              "closed": false,
+              "segments": [
+                {
+                  "id": "blue-cross-edge-4-s1",
+                  "p": [
+                    [
+                      48,
+                      18
+                    ],
+                    [
+                      48,
+                      23.3
+                    ],
+                    [
+                      48,
+                      28.6
+                    ],
+                    [
+                      47.99999999999999,
+                      33.89999999999999
+                    ]
+                  ],
+                  "lineage": {
+                    "root": "blue-cross-edge-4-trace",
+                    "range": [
+                      0,
+                      1
+                    ]
+                  }
+                }
+              ],
+              "style": {
+                "stroke": "#2559c0",
+                "fill": "none",
+                "width": 4,
+                "linecap": "round",
+                "linejoin": "round"
+              }
+            }
+          ],
+          "instances": [
+            {
+              "id": "warm-ring-outer-inst",
+              "path": "warm-ring-outer",
+              "matrix": [
+                1,
+                0,
+                0,
+                1,
+                0,
+                0
+              ],
+              "visible": true
+            },
+            {
+              "id": "warm-ring-hole-1-inst",
+              "path": "warm-ring-hole-1",
+              "matrix": [
+                1,
+                0,
+                0,
+                1,
+                0,
+                0
+              ],
+              "visible": true
+            },
+            {
+              "id": "leaf-outer-inst",
+              "path": "leaf-outer",
+              "matrix": [
+                1,
+                0,
+                0,
+                1,
+                0,
+                0
+              ],
+              "visible": true
+            },
+            {
+              "id": "blue-cross-edge-1-inst",
+              "path": "blue-cross-edge-1",
+              "matrix": [
+                1,
+                0,
+                0,
+                1,
+                0,
+                0
+              ],
+              "visible": true
+            },
+            {
+              "id": "blue-cross-edge-2-inst",
+              "path": "blue-cross-edge-2",
+              "matrix": [
+                1,
+                0,
+                0,
+                1,
+                0,
+                0
+              ],
+              "visible": true
+            },
+            {
+              "id": "blue-cross-edge-3-inst",
+              "path": "blue-cross-edge-3",
+              "matrix": [
+                1,
+                0,
+                0,
+                1,
+                0,
+                0
+              ],
+              "visible": true
+            },
+            {
+              "id": "blue-cross-edge-4-inst",
+              "path": "blue-cross-edge-4",
+              "matrix": [
+                1,
+                0,
+                0,
+                1,
+                0,
+                0
+              ],
+              "visible": true
+            }
+          ],
+          "marks": [],
+          "compounds": [
+            {
+              "id": "warm-ring-compound",
+              "objectId": "warm-ring",
+              "seedId": "warm-ring",
+              "rule": "evenodd",
+              "opacity": 0.8,
+              "color": null,
+              "gradient": {
+                "x1": 8.579863900253063,
+                "y1": 13.3363149076137,
+                "x2": 27.373128594063374,
+                "y2": 22.753197167392308,
+                "stops": [
+                  {
+                    "offset": 0,
+                    "color": [
+                      207,
+                      93,
+                      45
+                    ]
+                  },
+                  {
+                    "offset": 0.5,
+                    "color": [
+                      221,
+                      128,
+                      56
+                    ]
+                  },
+                  {
+                    "offset": 1,
+                    "color": [
+                      234,
+                      154,
+                      66
+                    ]
+                  }
+                ],
+                "space": "sRGB",
+                "spread": 60.375,
+                "id": "warm-ring-gradient"
+              },
+              "contours": [
+                {
+                  "pathId": "warm-ring-outer",
+                  "role": "outer"
+                },
+                {
+                  "pathId": "warm-ring-hole-1",
+                  "role": "hole"
+                }
+              ]
+            },
+            {
+              "id": "leaf-compound",
+              "objectId": "leaf",
+              "seedId": "leaf",
+              "rule": "evenodd",
+              "opacity": 0.9019607843137255,
+              "color": null,
+              "gradient": {
+                "x1": 10.065228697906981,
+                "y1": 45.01926279790122,
+                "x2": 24.598627875174344,
+                "y2": 57.187869733883105,
+                "stops": [
+                  {
+                    "offset": 0,
+                    "color": [
+                      102,
+                      160,
+                      88
+                    ]
+                  },
+                  {
+                    "offset": 0.5,
+                    "color": [
+                      134,
+                      176,
+                      91
+                    ]
+                  },
+                  {
+                    "offset": 1,
+                    "color": [
+                      159,
+                      191,
+                      94
+                    ]
+                  }
+                ],
+                "space": "sRGB",
+                "spread": 56.92624521072797,
+                "id": "leaf-gradient"
+              },
+              "contours": [
+                {
+                  "pathId": "leaf-outer",
+                  "role": "outer"
+                }
+              ]
+            }
+          ],
+          "junctions": [
+            {
+              "id": "blue-cross-junction",
+              "objectId": "blue-cross",
+              "seedId": "blue-cross",
+              "point": [
+                48,
+                18
+              ],
+              "links": [
+                {
+                  "pathId": "blue-cross-edge-1",
+                  "end": "start"
+                },
+                {
+                  "pathId": "blue-cross-edge-2",
+                  "end": "start"
+                },
+                {
+                  "pathId": "blue-cross-edge-3",
+                  "end": "start"
+                },
+                {
+                  "pathId": "blue-cross-edge-4",
+                  "end": "start"
+                }
+              ]
+            }
+          ],
+          "links": [
+            {
+              "pathId": "warm-ring-outer",
+              "objectId": "warm-ring",
+              "seedId": "warm-ring",
+              "role": "outer",
+              "seedAt": [
+                18,
+                8
+              ]
+            },
+            {
+              "pathId": "warm-ring-hole-1",
+              "objectId": "warm-ring",
+              "seedId": "warm-ring",
+              "role": "hole",
+              "seedAt": [
+                18,
+                8
+              ]
+            },
+            {
+              "pathId": "leaf-outer",
+              "objectId": "leaf",
+              "seedId": "leaf",
+              "role": "outer",
+              "seedAt": [
+                16,
+                51
+              ]
+            },
+            {
+              "pathId": "blue-cross-edge-1",
+              "objectId": "blue-cross",
+              "seedId": "blue-cross",
+              "role": "stroke-edge",
+              "seedAt": [
+                48,
+                18
+              ]
+            },
+            {
+              "pathId": "blue-cross-edge-2",
+              "objectId": "blue-cross",
+              "seedId": "blue-cross",
+              "role": "stroke-edge",
+              "seedAt": [
+                48,
+                18
+              ]
+            },
+            {
+              "pathId": "blue-cross-edge-3",
+              "objectId": "blue-cross",
+              "seedId": "blue-cross",
+              "role": "stroke-edge",
+              "seedAt": [
+                48,
+                18
+              ]
+            },
+            {
+              "pathId": "blue-cross-edge-4",
+              "objectId": "blue-cross",
+              "seedId": "blue-cross",
+              "role": "stroke-edge",
+              "seedAt": [
+                48,
+                18
+              ]
+            }
+          ]
+        },
+        "metrics": {
+          "nodes": 55,
+          "svgNodes": 55,
+          "nodesPerPath": [
+            {
+              "pathId": "warm-ring-outer",
+              "segments": 4,
+              "closed": true,
+              "nodes": 12
+            },
+            {
+              "pathId": "warm-ring-hole-1",
+              "segments": 3,
+              "closed": true,
+              "nodes": 9
+            },
+            {
+              "pathId": "leaf-outer",
+              "segments": 6,
+              "closed": true,
+              "nodes": 18
+            },
+            {
+              "pathId": "blue-cross-edge-1",
+              "segments": 1,
+              "closed": false,
+              "nodes": 4
+            },
+            {
+              "pathId": "blue-cross-edge-2",
+              "segments": 1,
+              "closed": false,
+              "nodes": 4
+            },
+            {
+              "pathId": "blue-cross-edge-3",
+              "segments": 1,
+              "closed": false,
+              "nodes": 4
+            },
+            {
+              "pathId": "blue-cross-edge-4",
+              "segments": 1,
+              "closed": false,
+              "nodes": 4
+            }
+          ],
+          "geometryBound": 0.4911,
+          "perPath": [
+            {
+              "pathId": "warm-ring-outer",
+              "bound": 0.25384670440544116,
+              "segments": 4
+            },
+            {
+              "pathId": "warm-ring-hole-1",
+              "bound": 0.2086491600110892,
+              "segments": 3
+            },
+            {
+              "pathId": "leaf-outer",
+              "bound": 0.4911099047540799,
+              "segments": 6
+            },
+            {
+              "pathId": "blue-cross-edge-1",
+              "bound": 0.020000000000007106,
+              "segments": 1
+            },
+            {
+              "pathId": "blue-cross-edge-2",
+              "bound": 0.02000000000001424,
+              "segments": 1
+            },
+            {
+              "pathId": "blue-cross-edge-3",
+              "bound": 0.020000000000007106,
+              "segments": 1
+            },
+            {
+              "pathId": "blue-cross-edge-4",
+              "bound": 0.02000000000001421,
+              "segments": 1
+            }
+          ],
+          "rms": 0.015397,
+          "rmsReal": 0.016068017047063336,
+          "checks": {
+            "geometry": true,
+            "nodes": true,
+            "rms": true
+          },
+          "feasible": true,
+          "realPass": {
+            "geometry": true,
+            "nodes": true,
+            "rms": true
+          }
+        }
+      },
+      "fine": {
+        "doc": {
+          "version": 1,
+          "paths": [
+            {
+              "id": "warm-ring-outer",
+              "name": "warm ring outer",
+              "closed": true,
+              "segments": [
+                {
+                  "id": "warm-ring-outer-s1",
+                  "p": [
+                    [
+                      15.5,
+                      6.213286740639152
+                    ],
+                    [
+                      12.563294133545714,
+                      7.430622803000864
+                    ],
+                    [
+                      9.801709689850972,
+                      8.879303161313015
+                    ],
+                    [
+                      8.020758683726783,
+                      11.62345010860825
+                    ]
+                  ],
+                  "lineage": {
+                    "root": "warm-ring-outer-trace",
+                    "range": [
+                      0,
+                      0.125
+                    ]
+                  }
+                },
+                {
+                  "id": "warm-ring-outer-s2",
+                  "p": [
+                    [
+                      8.020758683726783,
+                      11.62345010860825
+                    ],
+                    [
+                      5.706695043201999,
+                      13.990774583844138
+                    ],
+                    [
+                      6.143685830174407,
+                      17.50656824875933
+                    ],
+                    [
+                      6.230428409098268,
+                      20.537803874730724
+                    ]
+                  ],
+                  "lineage": {
+                    "root": "warm-ring-outer-trace",
+                    "range": [
+                      0.125,
+                      0.25
+                    ]
+                  }
+                },
+                {
+                  "id": "warm-ring-outer-s3",
+                  "p": [
+                    [
+                      6.230428409098268,
+                      20.537803874730724
+                    ],
+                    [
+                      6.68514714023305,
+                      23.805352740986823
+                    ],
+                    [
+                      9.115208773881704,
+                      26.034431701048405
+                    ],
+                    [
+                      11.564271851930371,
+                      27.977016365117926
+                    ]
+                  ],
+                  "lineage": {
+                    "root": "warm-ring-outer-trace",
+                    "range": [
+                      0.25,
+                      0.375
+                    ]
+                  }
+                },
+                {
+                  "id": "warm-ring-outer-s4",
+                  "p": [
+                    [
+                      11.564271851930371,
+                      27.977016365117926
+                    ],
+                    [
+                      13.924478465594786,
+                      30.27003874941252
+                    ],
+                    [
+                      17.47692481489727,
+                      29.77884963255583
+                    ],
+                    [
+                      20.49531087751061,
+                      29.801369850464173
+                    ]
+                  ],
+                  "lineage": {
+                    "root": "warm-ring-outer-trace",
+                    "range": [
+                      0.375,
+                      0.5
+                    ]
+                  }
+                },
+                {
+                  "id": "warm-ring-outer-s5",
+                  "p": [
+                    [
+                      20.49531087751061,
+                      29.801369850464173
+                    ],
+                    [
+                      23.631031005437293,
+                      29.19354880027744
+                    ],
+                    [
+                      26.154110458065226,
+                      27.050749904804306
+                    ],
+                    [
+                      27.98421796533582,
+                      24.51602979462379
+                    ]
+                  ],
+                  "lineage": {
+                    "root": "warm-ring-outer-trace",
+                    "range": [
+                      0.5,
+                      0.625
+                    ]
+                  }
+                },
+                {
+                  "id": "warm-ring-outer-s6",
+                  "p": [
+                    [
+                      27.98421796533582,
+                      24.51602979462379
+                    ],
+                    [
+                      29.956542617396174,
+                      22.046863213677977
+                    ],
+                    [
+                      30.02498107397907,
+                      18.593416626579952
+                    ],
+                    [
+                      29.834377042589253,
+                      15.55188726947531
+                    ]
+                  ],
+                  "lineage": {
+                    "root": "warm-ring-outer-trace",
+                    "range": [
+                      0.625,
+                      0.75
+                    ]
+                  }
+                },
+                {
+                  "id": "warm-ring-outer-s7",
+                  "p": [
+                    [
+                      29.834377042589253,
+                      15.55188726947531
+                    ],
+                    [
+                      28.990186271589096,
+                      12.416236656556734
+                    ],
+                    [
+                      26.96351455732476,
+                      10.055914534502554
+                    ],
+                    [
+                      24.523054246713652,
+                      8.005588510616231
+                    ]
+                  ],
+                  "lineage": {
+                    "root": "warm-ring-outer-trace",
+                    "range": [
+                      0.75,
+                      0.875
+                    ]
+                  }
+                },
+                {
+                  "id": "warm-ring-outer-s8",
+                  "p": [
+                    [
+                      24.523054246713652,
+                      8.005588510616231
+                    ],
+                    [
+                      21.76963982892505,
+                      6.246928244797895
+                    ],
+                    [
+                      18.691973808574282,
+                      5.93122479413448
+                    ],
+                    [
+                      15.5,
+                      6.213286740639152
+                    ]
+                  ],
+                  "lineage": {
+                    "root": "warm-ring-outer-trace",
+                    "range": [
+                      0.875,
+                      1
+                    ]
+                  }
+                }
+              ],
+              "style": {
+                "stroke": "none",
+                "fill": "none",
+                "width": 1
+              }
+            },
+            {
+              "id": "warm-ring-hole-1",
+              "name": "warm ring hole 1",
+              "closed": true,
+              "segments": [
+                {
+                  "id": "warm-ring-hole-1-s1",
+                  "p": [
+                    [
+                      16.5,
+                      13.125766873453902
+                    ],
+                    [
+                      14.108938002771518,
+                      14.32983113662929
+                    ],
+                    [
+                      12.557791187757436,
+                      16.722442179517795
+                    ],
+                    [
+                      13.184456616368303,
+                      19.429570380393393
+                    ]
+                  ],
+                  "lineage": {
+                    "root": "warm-ring-hole-1-trace",
+                    "range": [
+                      0,
+                      0.25
+                    ]
+                  }
+                },
+                {
+                  "id": "warm-ring-hole-1-s2",
+                  "p": [
+                    [
+                      13.184456616368303,
+                      19.429570380393393
+                    ],
+                    [
+                      14.226612825690395,
+                      21.935266523338715
+                    ],
+                    [
+                      16.84037116653946,
+                      23.233730161559308
+                    ],
+                    [
+                      19.486609125958466,
+                      22.6639344180601
+                    ]
+                  ],
+                  "lineage": {
+                    "root": "warm-ring-hole-1-trace",
+                    "range": [
+                      0.25,
+                      0.5
+                    ]
+                  }
+                },
+                {
+                  "id": "warm-ring-hole-1-s3",
+                  "p": [
+                    [
+                      19.486609125958466,
+                      22.6639344180601
+                    ],
+                    [
+                      22.007871855595567,
+                      21.684113131699863
+                    ],
+                    [
+                      23.444048174902488,
+                      19.09592766639572
+                    ],
+                    [
+                      22.771005196335434,
+                      16.455417610873713
+                    ]
+                  ],
+                  "lineage": {
+                    "root": "warm-ring-hole-1-trace",
+                    "range": [
+                      0.5,
+                      0.75
+                    ]
+                  }
+                },
+                {
+                  "id": "warm-ring-hole-1-s4",
+                  "p": [
+                    [
+                      22.771005196335434,
+                      16.455417610873713
+                    ],
+                    [
+                      21.605052580799203,
+                      14.051913586291318
+                    ],
+                    [
+                      19.209805250065678,
+                      12.473035663853064
+                    ],
+                    [
+                      16.5,
+                      13.125766873453902
+                    ]
+                  ],
+                  "lineage": {
+                    "root": "warm-ring-hole-1-trace",
+                    "range": [
+                      0.75,
+                      1
+                    ]
+                  }
+                }
+              ],
+              "style": {
+                "stroke": "none",
+                "fill": "none",
+                "width": 1
+              }
+            },
+            {
+              "id": "leaf-outer",
+              "name": "leaf outer",
+              "closed": true,
+              "segments": [
+                {
+                  "id": "leaf-outer-s1",
+                  "p": [
+                    [
+                      13.5,
+                      41.28767122837477
+                    ],
+                    [
+                      10.755259524873901,
+                      42.55035911923113
+                    ],
+                    [
+                      8.540091579164551,
+                      44.453142551299585
+                    ],
+                    [
+                      6.764315981830314,
+                      46.88702053116773
+                    ]
+                  ],
+                  "lineage": {
+                    "root": "leaf-outer-trace",
+                    "range": [
+                      0,
+                      0.125
+                    ]
+                  }
+                },
+                {
+                  "id": "leaf-outer-s2",
+                  "p": [
+                    [
+                      6.764315981830314,
+                      46.88702053116773
+                    ],
+                    [
+                      5.463686826437087,
+                      49.36372923759296
+                    ],
+                    [
+                      6.4861451527176435,
+                      52.741000862341416
+                    ],
+                    [
+                      6.06095803522505,
+                      55.55708147907742
+                    ]
+                  ],
+                  "lineage": {
+                    "root": "leaf-outer-trace",
+                    "range": [
+                      0.125,
+                      0.25
+                    ]
+                  }
+                },
+                {
+                  "id": "leaf-outer-s3",
+                  "p": [
+                    [
+                      6.06095803522505,
+                      55.55708147907742
+                    ],
+                    [
+                      4.504920995833706,
+                      59.94458665092075
+                    ],
+                    [
+                      8.937733453376488,
+                      59.06016715355834
+                    ],
+                    [
+                      11.722733809249231,
+                      59
+                    ]
+                  ],
+                  "lineage": {
+                    "root": "leaf-outer-trace",
+                    "range": [
+                      0.25,
+                      0.375
+                    ]
+                  }
+                },
+                {
+                  "id": "leaf-outer-s4",
+                  "p": [
+                    [
+                      11.722733809249231,
+                      59
+                    ],
+                    [
+                      14.68053059914021,
+                      59.00000000000001
+                    ],
+                    [
+                      17.63832738903128,
+                      58.99999999999998
+                    ],
+                    [
+                      20.59612417892226,
+                      59
+                    ]
+                  ],
+                  "lineage": {
+                    "root": "leaf-outer-trace",
+                    "range": [
+                      0.375,
+                      0.5
+                    ]
+                  }
+                },
+                {
+                  "id": "leaf-outer-s5",
+                  "p": [
+                    [
+                      20.59612417892226,
+                      59
+                    ],
+                    [
+                      23.59604727945439,
+                      59.35563142760959
+                    ],
+                    [
+                      27.017701639000038,
+                      59.33564768520526
+                    ],
+                    [
+                      27.332538911407575,
+                      55.52596473930557
+                    ]
+                  ],
+                  "lineage": {
+                    "root": "leaf-outer-trace",
+                    "range": [
+                      0.5,
+                      0.625
+                    ]
+                  }
+                },
+                {
+                  "id": "leaf-outer-s6",
+                  "p": [
+                    [
+                      27.332538911407575,
+                      55.52596473930557
+                    ],
+                    [
+                      27.691275817804637,
+                      52.81428015418128
+                    ],
+                    [
+                      30.71102653932365,
+                      49.83611042703586
+                    ],
+                    [
+                      29.2677362829202,
+                      47.27042141108138
+                    ]
+                  ],
+                  "lineage": {
+                    "root": "leaf-outer-trace",
+                    "range": [
+                      0.625,
+                      0.75
+                    ]
+                  }
+                },
+                {
+                  "id": "leaf-outer-s7",
+                  "p": [
+                    [
+                      29.2677362829202,
+                      47.27042141108138
+                    ],
+                    [
+                      27.313863510519283,
+                      45.030298327238526
+                    ],
+                    [
+                      24.89679096051925,
+                      43.264034456452286
+                    ],
+                    [
+                      22.22705507936181,
+                      42.002709946450636
+                    ]
+                  ],
+                  "lineage": {
+                    "root": "leaf-outer-trace",
+                    "range": [
+                      0.75,
+                      0.875
+                    ]
+                  }
+                },
+                {
+                  "id": "leaf-outer-s8",
+                  "p": [
+                    [
+                      22.22705507936181,
+                      42.002709946450636
+                    ],
+                    [
+                      19.35891112640857,
+                      41.14812306396259
+                    ],
+                    [
+                      16.469096351689572,
+                      40.62025507910334
+                    ],
+                    [
+                      13.5,
+                      41.28767122837477
+                    ]
+                  ],
+                  "lineage": {
+                    "root": "leaf-outer-trace",
+                    "range": [
+                      0.875,
+                      1
+                    ]
+                  }
+                }
+              ],
+              "style": {
+                "stroke": "none",
+                "fill": "none",
+                "width": 1
+              }
+            },
+            {
+              "id": "blue-cross-edge-1",
+              "name": "blue cross edge 1",
+              "closed": false,
+              "segments": [
+                {
+                  "id": "blue-cross-edge-1-s1",
+                  "p": [
+                    [
+                      48,
+                      18
+                    ],
+                    [
+                      44.699999999999996,
+                      17.999999999999993
+                    ],
+                    [
+                      41.40000000000002,
+                      18.000000000000004
+                    ],
+                    [
+                      38.10000000000001,
+                      18
+                    ]
+                  ],
+                  "lineage": {
+                    "root": "blue-cross-edge-1-trace",
+                    "range": [
+                      0,
+                      1
+                    ]
+                  }
+                }
+              ],
+              "style": {
+                "stroke": "#2559c0",
+                "fill": "none",
+                "width": 4,
+                "linecap": "round",
+                "linejoin": "round"
+              }
+            },
+            {
+              "id": "blue-cross-edge-2",
+              "name": "blue cross edge 2",
+              "closed": false,
+              "segments": [
+                {
+                  "id": "blue-cross-edge-2-s1",
+                  "p": [
+                    [
+                      48,
+                      18
+                    ],
+                    [
+                      48.00000000000002,
+                      13.699999999999998
+                    ],
+                    [
+                      47.999999999999964,
+                      9.400000000000007
+                    ],
+                    [
+                      48,
+                      5.100000000000007
+                    ]
+                  ],
+                  "lineage": {
+                    "root": "blue-cross-edge-2-trace",
+                    "range": [
+                      0,
+                      1
+                    ]
+                  }
+                }
+              ],
+              "style": {
+                "stroke": "#2559c0",
+                "fill": "none",
+                "width": 4,
+                "linecap": "round",
+                "linejoin": "round"
+              }
+            },
+            {
+              "id": "blue-cross-edge-3",
+              "name": "blue cross edge 3",
+              "closed": false,
+              "segments": [
+                {
+                  "id": "blue-cross-edge-3-s1",
+                  "p": [
+                    [
+                      48,
+                      18
+                    ],
+                    [
+                      51.63333333333336,
+                      17.999999999999982
+                    ],
+                    [
+                      55.26666666666669,
+                      18.000000000000018
+                    ],
+                    [
+                      58.89999999999999,
+                      18
+                    ]
+                  ],
+                  "lineage": {
+                    "root": "blue-cross-edge-3-trace",
+                    "range": [
+                      0,
+                      1
+                    ]
+                  }
+                }
+              ],
+              "style": {
+                "stroke": "#2559c0",
+                "fill": "none",
+                "width": 4,
+                "linecap": "round",
+                "linejoin": "round"
+              }
+            },
+            {
+              "id": "blue-cross-edge-4",
+              "name": "blue cross edge 4",
+              "closed": false,
+              "segments": [
+                {
+                  "id": "blue-cross-edge-4-s1",
+                  "p": [
+                    [
+                      48,
+                      18
+                    ],
+                    [
+                      48,
+                      23.3
+                    ],
+                    [
+                      48,
+                      28.6
+                    ],
+                    [
+                      47.99999999999999,
+                      33.89999999999999
+                    ]
+                  ],
+                  "lineage": {
+                    "root": "blue-cross-edge-4-trace",
+                    "range": [
+                      0,
+                      1
+                    ]
+                  }
+                }
+              ],
+              "style": {
+                "stroke": "#2559c0",
+                "fill": "none",
+                "width": 4,
+                "linecap": "round",
+                "linejoin": "round"
+              }
+            }
+          ],
+          "instances": [
+            {
+              "id": "warm-ring-outer-inst",
+              "path": "warm-ring-outer",
+              "matrix": [
+                1,
+                0,
+                0,
+                1,
+                0,
+                0
+              ],
+              "visible": true
+            },
+            {
+              "id": "warm-ring-hole-1-inst",
+              "path": "warm-ring-hole-1",
+              "matrix": [
+                1,
+                0,
+                0,
+                1,
+                0,
+                0
+              ],
+              "visible": true
+            },
+            {
+              "id": "leaf-outer-inst",
+              "path": "leaf-outer",
+              "matrix": [
+                1,
+                0,
+                0,
+                1,
+                0,
+                0
+              ],
+              "visible": true
+            },
+            {
+              "id": "blue-cross-edge-1-inst",
+              "path": "blue-cross-edge-1",
+              "matrix": [
+                1,
+                0,
+                0,
+                1,
+                0,
+                0
+              ],
+              "visible": true
+            },
+            {
+              "id": "blue-cross-edge-2-inst",
+              "path": "blue-cross-edge-2",
+              "matrix": [
+                1,
+                0,
+                0,
+                1,
+                0,
+                0
+              ],
+              "visible": true
+            },
+            {
+              "id": "blue-cross-edge-3-inst",
+              "path": "blue-cross-edge-3",
+              "matrix": [
+                1,
+                0,
+                0,
+                1,
+                0,
+                0
+              ],
+              "visible": true
+            },
+            {
+              "id": "blue-cross-edge-4-inst",
+              "path": "blue-cross-edge-4",
+              "matrix": [
+                1,
+                0,
+                0,
+                1,
+                0,
+                0
+              ],
+              "visible": true
+            }
+          ],
+          "marks": [],
+          "compounds": [
+            {
+              "id": "warm-ring-compound",
+              "objectId": "warm-ring",
+              "seedId": "warm-ring",
+              "rule": "evenodd",
+              "opacity": 0.8,
+              "color": null,
+              "gradient": {
+                "x1": 8.579863900253063,
+                "y1": 13.3363149076137,
+                "x2": 27.373128594063374,
+                "y2": 22.753197167392308,
+                "stops": [
+                  {
+                    "offset": 0,
+                    "color": [
+                      207,
+                      93,
+                      45
+                    ]
+                  },
+                  {
+                    "offset": 0.5,
+                    "color": [
+                      221,
+                      128,
+                      56
+                    ]
+                  },
+                  {
+                    "offset": 1,
+                    "color": [
+                      234,
+                      154,
+                      66
+                    ]
+                  }
+                ],
+                "space": "sRGB",
+                "spread": 60.375,
+                "id": "warm-ring-gradient"
+              },
+              "contours": [
+                {
+                  "pathId": "warm-ring-outer",
+                  "role": "outer"
+                },
+                {
+                  "pathId": "warm-ring-hole-1",
+                  "role": "hole"
+                }
+              ]
+            },
+            {
+              "id": "leaf-compound",
+              "objectId": "leaf",
+              "seedId": "leaf",
+              "rule": "evenodd",
+              "opacity": 0.9019607843137255,
+              "color": null,
+              "gradient": {
+                "x1": 10.065228697906981,
+                "y1": 45.01926279790122,
+                "x2": 24.598627875174344,
+                "y2": 57.187869733883105,
+                "stops": [
+                  {
+                    "offset": 0,
+                    "color": [
+                      102,
+                      160,
+                      88
+                    ]
+                  },
+                  {
+                    "offset": 0.5,
+                    "color": [
+                      134,
+                      176,
+                      91
+                    ]
+                  },
+                  {
+                    "offset": 1,
+                    "color": [
+                      159,
+                      191,
+                      94
+                    ]
+                  }
+                ],
+                "space": "sRGB",
+                "spread": 56.92624521072797,
+                "id": "leaf-gradient"
+              },
+              "contours": [
+                {
+                  "pathId": "leaf-outer",
+                  "role": "outer"
+                }
+              ]
+            }
+          ],
+          "junctions": [
+            {
+              "id": "blue-cross-junction",
+              "objectId": "blue-cross",
+              "seedId": "blue-cross",
+              "point": [
+                48,
+                18
+              ],
+              "links": [
+                {
+                  "pathId": "blue-cross-edge-1",
+                  "end": "start"
+                },
+                {
+                  "pathId": "blue-cross-edge-2",
+                  "end": "start"
+                },
+                {
+                  "pathId": "blue-cross-edge-3",
+                  "end": "start"
+                },
+                {
+                  "pathId": "blue-cross-edge-4",
+                  "end": "start"
+                }
+              ]
+            }
+          ],
+          "links": [
+            {
+              "pathId": "warm-ring-outer",
+              "objectId": "warm-ring",
+              "seedId": "warm-ring",
+              "role": "outer",
+              "seedAt": [
+                18,
+                8
+              ]
+            },
+            {
+              "pathId": "warm-ring-hole-1",
+              "objectId": "warm-ring",
+              "seedId": "warm-ring",
+              "role": "hole",
+              "seedAt": [
+                18,
+                8
+              ]
+            },
+            {
+              "pathId": "leaf-outer",
+              "objectId": "leaf",
+              "seedId": "leaf",
+              "role": "outer",
+              "seedAt": [
+                16,
+                51
+              ]
+            },
+            {
+              "pathId": "blue-cross-edge-1",
+              "objectId": "blue-cross",
+              "seedId": "blue-cross",
+              "role": "stroke-edge",
+              "seedAt": [
+                48,
+                18
+              ]
+            },
+            {
+              "pathId": "blue-cross-edge-2",
+              "objectId": "blue-cross",
+              "seedId": "blue-cross",
+              "role": "stroke-edge",
+              "seedAt": [
+                48,
+                18
+              ]
+            },
+            {
+              "pathId": "blue-cross-edge-3",
+              "objectId": "blue-cross",
+              "seedId": "blue-cross",
+              "role": "stroke-edge",
+              "seedAt": [
+                48,
+                18
+              ]
+            },
+            {
+              "pathId": "blue-cross-edge-4",
+              "objectId": "blue-cross",
+              "seedId": "blue-cross",
+              "role": "stroke-edge",
+              "seedAt": [
+                48,
+                18
+              ]
+            }
+          ]
+        },
+        "metrics": {
+          "nodes": 76,
+          "svgNodes": 76,
+          "nodesPerPath": [
+            {
+              "pathId": "warm-ring-outer",
+              "segments": 8,
+              "closed": true,
+              "nodes": 24
+            },
+            {
+              "pathId": "warm-ring-hole-1",
+              "segments": 4,
+              "closed": true,
+              "nodes": 12
+            },
+            {
+              "pathId": "leaf-outer",
+              "segments": 8,
+              "closed": true,
+              "nodes": 24
+            },
+            {
+              "pathId": "blue-cross-edge-1",
+              "segments": 1,
+              "closed": false,
+              "nodes": 4
+            },
+            {
+              "pathId": "blue-cross-edge-2",
+              "segments": 1,
+              "closed": false,
+              "nodes": 4
+            },
+            {
+              "pathId": "blue-cross-edge-3",
+              "segments": 1,
+              "closed": false,
+              "nodes": 4
+            },
+            {
+              "pathId": "blue-cross-edge-4",
+              "segments": 1,
+              "closed": false,
+              "nodes": 4
+            }
+          ],
+          "geometryBound": 0.3812,
+          "perPath": [
+            {
+              "pathId": "warm-ring-outer",
+              "bound": 0.2087761181115997,
+              "segments": 8
+            },
+            {
+              "pathId": "warm-ring-hole-1",
+              "bound": 0.19167060140687123,
+              "segments": 4
+            },
+            {
+              "pathId": "leaf-outer",
+              "bound": 0.3811859123829013,
+              "segments": 8
+            },
+            {
+              "pathId": "blue-cross-edge-1",
+              "bound": 0.020000000000007106,
+              "segments": 1
+            },
+            {
+              "pathId": "blue-cross-edge-2",
+              "bound": 0.02000000000001424,
+              "segments": 1
+            },
+            {
+              "pathId": "blue-cross-edge-3",
+              "bound": 0.020000000000007106,
+              "segments": 1
+            },
+            {
+              "pathId": "blue-cross-edge-4",
+              "bound": 0.02000000000001421,
+              "segments": 1
+            }
+          ],
+          "rms": 0.013606,
+          "rmsReal": 0.013764143182071968,
+          "checks": {
+            "geometry": true,
+            "nodes": true,
+            "rms": true
+          },
+          "feasible": true,
+          "realPass": {
+            "geometry": true,
+            "nodes": true,
+            "rms": true
+          }
+        }
+      }
+    }
+  }
+}

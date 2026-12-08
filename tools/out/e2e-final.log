@@ -1,0 +1,77 @@
+STATE recon: {
+ "adoptedId": "fine",
+ "stale": false,
+ "recomputing": false,
+ "drafts": {
+  "light": {
+   "nodes": 55,
+   "svgNodes": 55,
+   "geometryBound": 0.4911,
+   "rms": 0.015397,
+   "rmsReal": 0.016068017047063336,
+   "feasible": true,
+   "hasSVG": true
+  },
+  "fine": {
+   "nodes": 76,
+   "svgNodes": 76,
+   "geometryBound": 0.3812,
+   "rms": 0.013606,
+   "rmsReal": 0.013764143182071968,
+   "feasible": true,
+   "hasSVG": true
+  }
+ }
+}
+PASS two draft cards rendered 
+PASS light nodes 55-ish <=80 light=55
+PASS fine nodes <=80 fine=76
+PASS light fewer nodes than fine 55 < 76
+PASS light geometry <=0.8 0.4911
+PASS fine geometry <=0.8 0.3812
+PASS light real RMS <=0.025 0.016068017047063336
+PASS fine real RMS <=0.025 0.013764143182071968
+PASS fine RMS smaller than light (real render) fine=0.013764143182071968 light=0.016068017047063336
+PASS ring compound has outer+hole (2 contours) {"id": "warm-ring-compound", "contours": ["warm-ring-outer", "warm-ring-hole-1"], "gradient": true, "opacity": 0.8}
+PASS ring contour ids are outer + hole ['warm-ring-outer', 'warm-ring-hole-1']
+PASS leaf compound keeps gradient 
+PASS blue cross one shared junction with 4 links {"id": "blue-cross-junction", "objectId": "blue-cross", "seedId": "blue-cross", "point": [48, 18], "links": [{"pathId": "blue-cross-edge-1", "end": "start"}, {"pathId": "blue-cross-edge-2", "end": "start"}, {"pathId": "blue-cross-edge-3", "end": "start"}, {"pathId": "blue-cross-edge-4", "end": "start"}]}
+PASS junction at (48,18) [48, 18]
+PASS API real fine RMS matches card 0.013764143182071968 vs 0.013764143182071968
+PASS center pixel (18,18) of fine SVG is transparent [0, 0, 0, 0]
+PASS junction dragged to ~(54,14) [53.99999629187068, 14.000001917443747]
+PASS all 4 edge endpoints remain exactly co-located after drag [{"pathId": "blue-cross-edge-1", "end": "start", "anchor": [53.99999629187068, 14.000001917443747], "coincident": true}, {"pathId": "blue-cross-edge-2", "end": "start", "anchor": [53.99999629187068, 14.000001917443747], "coincident": true}, {"pathId": "blue-cross-edge-3", "end": "start", "anchor": [53.99999629187068, 14.000001917443747], "coincident": true}, {"pathId": "blue-cross-edge-4", "end": "start", "anchor": [53.99999629187068, 14.000001917443747], "coincident": true}]
+PASS node panel shows moved coords {'x': '54', 'y': '14', 'panelHidden': False}
+PASS ring recolor applies to whole compound and drops gradient {"color": "#ff00aa", "gradient": null}
+PASS undo restores ring gradient 
+PASS cross edge instance exists in the editor dropdown blue-cross-edge-1-inst
+PASS one edge width changed to 7.5 while others stay 4 [7.5, 4, 4, 4]
+PASS width undo restores 4.0 [4, 4, 4, 4]
+PASS source link panel names warm-ring identity and real pixel RGBA warm-ring · outer · seed warm-ring @[18,8]
+real source pixel (18,8) RGBA 215,115,51,204 · 424 supported pixels · tolerance 0.16
+PASS source lens canvas paints real pixels 
+PASS project format v2 with workshop 
+PASS project carries real source PNG data URL 
+PASS project carries seeds + tolerance + common limits 
+PASS project carries both drafts and adopted id 
+PASS project history contains the junction move command [{"op": "moveNode", "junction": "blue-cross-junction", "point": [53.99999629187068, 14.000001917443747]}, {"op": "style", "path": "blue-cross-edge-1", "style": {"stroke": "#2559c0", "width": 7.5, "fill": "none"}}]
+PASS download fine SVG 11296
+PASS download light SVG 9624
+PASS downloaded fine SVG has gradient + evenodd + junction attrs 
+PASS imported doc is the file alone (recon session cleared) 
+PASS imported SVG restores ring outer+hole {"id": "warm-ring-compound", "contours": ["warm-ring-outer", "warm-ring-hole-1"], "gradient": true, "opacity": 0.8}
+PASS imported SVG restores gradients 
+PASS imported file restores original junction at (48,18) with 4 coincident endpoints [48, 18]
+PASS imported shared node drag keeps 4 edges共点 [40.0000014983575, 26.000001310048354]
+PASS fresh context preserves edited adopted junction (~54,14) [53.99999629187068, 14.000001917443747]
+PASS fresh context recomputes two qualified drafts {"light": {"nodes": 55, "svgNodes": 55, "geometryBound": 0.4911, "rms": 0.015397, "rmsReal": 0.016068017047063336, "feasible": true, "hasSVG": true}, "fine": {"nodes": 76, "svgNodes": 76, "geometryBound": 0.3812, "rms": 0.013606, "rmsReal": 0.013764143182071968, "feasible": true, "hasSVG": true}}
+PASS recompute does not overwrite the edited adopted draft [53.99999629187068, 14.000001917443747]
+PASS no page errors in fresh context 
+PASS zero-support seed reports an error Seed (18,18) has no visible support: the pixel is transparent.
+PASS old two drafts retained after failed run ['fine', 'light']
+PASS adopted draft unchanged after failure fine
+PASS >96px PNG rejected with clear reason PNG is 100×100; only images up to 96×96 are in scope.
+PASS no console/page errors in primary context 
+
+==== E2E 48/48 passed ====
+exit=0

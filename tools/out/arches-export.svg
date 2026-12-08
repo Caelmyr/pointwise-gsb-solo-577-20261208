@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="18.434752415750147 68.43475241575015 273.1272975194312 59.12729751943118">
+<defs>
+<path id="arch-a" data-name="Arch A" d="M 0 0 C 26.666666666666668 53.333333333333336 53.333333333333336 53.333333333333336 80 0" data-segments="[{&quot;id&quot;:&quot;arch-a-s1&quot;,&quot;lineage&quot;:{&quot;root&quot;:&quot;arch-a-s1&quot;,&quot;range&quot;:[0,1]}}]" fill="none" stroke="#305fd1" stroke-width="2"/>
+<path id="arch-b" data-name="Arch B" d="M 0 0 C 26.666666666666668 40 53.333333333333336 40 80 0" data-segments="[{&quot;id&quot;:&quot;arch-b-s1&quot;,&quot;lineage&quot;:{&quot;root&quot;:&quot;arch-b-s1&quot;,&quot;range&quot;:[0,1]}}]" fill="none" stroke="#cb6b47" stroke-width="2"/>
+</defs>
+<use id="blue" href="#arch-a" transform="matrix(1.4 0 0 0.7 30 80)" visibility="visible"/>
+<use id="clay" href="#arch-b" transform="matrix(1 0 0 1.2 200 80)" visibility="visible"/>
+<metadata id="curve-loom-marks">[{&quot;id&quot;:&quot;crest&quot;,&quot;instance&quot;:&quot;blue&quot;,&quot;mode&quot;:&quot;param&quot;,&quot;root&quot;:&quot;arch-a-s1&quot;,&quot;u&quot;:0.5}]</metadata>
+</svg>

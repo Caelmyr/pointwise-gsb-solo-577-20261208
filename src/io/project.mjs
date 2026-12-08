@@ -1,3 +1,7 @@
 import {replay,history} from '../edit/index.mjs';import {parseJSON,encodeJSON} from './codec.mjs';
 export function saveProject(h){replay({...h,cursor:h.commands.length});return encodeJSON({format:'curve-loom/1',base:h.base,commands:h.commands,cursor:h.cursor});}
 export function openProject(text){let raw=parseJSON(text);if(raw?.format!=='curve-loom/1')throw Error('Not a Curve Loom project.');let h={...history(raw.base),commands:structuredClone(raw.commands),cursor:raw.cursor};replay({...h,cursor:h.commands?.length});replay(h);return h;}
+// Workshop bundle additionally carries the real source PNG bytes, seeds, one color tolerance,
+// the common hard limits and both generated drafts (the adopted history is the live document).
+export function saveWorkshop(h,workshop){replay({...h,cursor:h.commands.length});return encodeJSON({format:'curve-loom/2',base:h.base,commands:h.commands,cursor:h.cursor,workshop});}
+export function openWorkshop(text){let raw=parseJSON(text);if(raw?.format==='curve-loom/1')return{h:openProject(text),workshop:null};if(raw?.format!=='curve-loom/2')throw Error('Not a Curve Loom project.');let h={...history(raw.base),commands:structuredClone(raw.commands),cursor:raw.cursor};replay({...h,cursor:h.commands?.length});replay(h);if(!raw.workshop||!raw.workshop.source?.pngDataUrl||!raw.workshop.limits)throw Error('Workshop project is missing source or hard limits.');return{h,workshop:raw.workshop};}
