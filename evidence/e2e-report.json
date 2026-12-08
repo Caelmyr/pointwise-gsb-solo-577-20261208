@@ -1,0 +1,197 @@
+[
+  {
+    "name": "original flow: matrix applied to loop-main",
+    "ok": true,
+    "detail": "0.02 0 0 0.01 0 0"
+  },
+  {
+    "name": "Save project bytes match codec-generated real project",
+    "ok": true,
+    "detail": "ui=ec4584453f6a ref=ec4584453f6a"
+  },
+  {
+    "name": "Export vector SVG still works and carries the loop + applied matrix",
+    "ok": true,
+    "detail": "1104 bytes, matrix present=True"
+  },
+  {
+    "name": "original homepage canvas refits and shows the applied loop",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "ribbon live bridge reads the current homepage loop-main project",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "A adopted: manufacturing compliant",
+    "ok": true,
+    "detail": "制造合规 · max roll 0.0848≤0.1"
+  },
+  {
+    "name": "A adopted: slot BLOCKED (not called installed)",
+    "ok": true,
+    "detail": "槽受挡 · 厚向 0.00742>0.005"
+  },
+  {
+    "name": "B contrast: manufacturing compliant",
+    "ok": true,
+    "detail": "制造合规 · max roll 0.0952≤0.1"
+  },
+  {
+    "name": "B contrast: slot installable",
+    "ok": true,
+    "detail": "槽可安装 · 厚向 0.00200≤0.005"
+  },
+  {
+    "name": "adoption rationale names lowest roll priority",
+    "ok": true,
+    "detail": "在 2 件制造合规构造中，自动采用件 · 低最大附加 roll（厚度受挡） 的实际角点恢复最大附加 roll 率最低（0.084805715 /mm ≤ 工单限 0.1）；低 roll 优先，槽贴合作为独立结果展示，不改变自动采用。"
+  },
+  {
+    "name": "A entity canvas rendered real pixels",
+    "ok": true,
+    "detail": "{'sum': 1819368253, 'nonwhite': 58220}"
+  },
+  {
+    "name": "B entity canvas rendered real pixels",
+    "ok": true,
+    "detail": "{'sum': 1820988948, 'nonwhite': 57704}"
+  },
+  {
+    "name": "A/B entity canvases differ",
+    "ok": true,
+    "detail": "1819368253 vs 1820988948"
+  },
+  {
+    "name": "A/B section canvases differ",
+    "ok": true,
+    "detail": "666623736 vs 659108753"
+  },
+  {
+    "name": "entity JSON valid with 384/768: ui-A.entity.json",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "entity JSON valid with 384/768: ui-B.entity.json",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "A/B entity JSON bytes differ",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "entity PNGs are real images and differ (A vs B)",
+    "ok": true,
+    "detail": "A=(1000, 680) colors=10668"
+  },
+  {
+    "name": "section PNGs are real images and differ",
+    "ok": true,
+    "detail": "colors A=2814 B=1967"
+  },
+  {
+    "name": "bundle contains project + work order + two entities",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "one-click bundled sample project + work order build works",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "receiver: A independently re-verified mfg-legal but slot blocked",
+    "ok": true,
+    "detail": "槽受挡 · 厚向 0.00742>0.005"
+  },
+  {
+    "name": "receiver entity download is the exact received bytes",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "receiver: B independently judged installable",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "receiver renders + downloads B entity PNG",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "receiver: uncompensated over-roll piece rejected (segment 95)",
+    "ok": true,
+    "detail": "实体被拒绝，不视为安装成功，也不覆盖保留件： | · 制造不合规：由实际角点恢复的最大附加 roll 率 8.828164615 /mm（段 95，含 95→0 接头段）超过工单硬限 0.1（容差 1e-9）。"
+  },
+  {
+    "name": "receiver: rejected file keeps previous good canvas bytes/pixels",
+    "ok": true,
+    "detail": "1820988948 vs 1820988948"
+  },
+  {
+    "name": "receiver: front/back seam swap rejected with correspondence reason",
+    "ok": true,
+    "detail": "实体被拒绝，不视为安装成功，也不覆盖保留件： | · 流形边校验失败：15 条无向边不是“两次反向”（共 1159 条边）。 | · 材料角点对应关系破坏：4 条同角色纵向环接边缺失（如 ring95·k0→ring0·k0；ring95·k1→ring0·k1；ring95·k2→ring0·k2；ring95·k3→ring0·k3）；两个接头未接回同一材料方向，属正反面错接/半扭坏件。"
+  },
+  {
+    "name": "receiver: swap rejection also retains previous canvas",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "receiver: current slot gap 0.003 blocks the formerly fit B",
+    "ok": true,
+    "detail": "槽受挡 · 厚向 0.00200>0.0015"
+  },
+  {
+    "name": "receiver: reshaped heights make old B fail wire identity",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "receiver: canonical work order restores B install verdict",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "390px: restored card/canvas fit narrow viewport",
+    "ok": true,
+    "detail": "{'canvasW': 340, 'canvasRight': 365, 'cardW': 366, 'innerW': 390}"
+  },
+  {
+    "name": "390px restored download entity JSON is byte-identical to first download",
+    "ok": true,
+    "detail": "71e261f0d29b vs 71e261f0d29b"
+  },
+  {
+    "name": "390px restored entity PNG renders same image",
+    "ok": true,
+    "detail": "png sha 2e96c91f3bf0 vs 2e96c91f3bf0"
+  },
+  {
+    "name": "390px restored entity PNG pixels match first render",
+    "ok": true,
+    "detail": "diff bbox=None"
+  },
+  {
+    "name": "changed-height rebuild produces a different entity PNG",
+    "ok": true,
+    "detail": "colors=10448"
+  },
+  {
+    "name": "tight max_roll=0.05 yields explicit no-compliant prompt and keeps piece",
+    "ok": true,
+    "detail": "本次构造被拒绝：当前工单硬限下没有构造出制造合规件；保留上一实际件，未修改任何限幅。\n· adopted-low-roll: 制造不合规：由实际角点恢复的最大附加 roll 率 0.084805715 /mm（段 46，含 95→0 接头段）超过工单硬限 0.05（容差 1e-9）。\n· contrast-slot-fit: 制造不合规：由实际角点恢复的最大"
+  },
+  {
+    "name": "failed rebuild does not blank/change the retained canvas",
+    "ok": true,
+    "detail": ""
+  }
+]

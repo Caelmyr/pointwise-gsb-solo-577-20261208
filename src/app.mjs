@@ -7,6 +7,11 @@ import {draw,pick,world,fit,controlHit} from './view/index.mjs';
 import {saveProject,openProject,download,canvasPNG,exportSVG,importSVG,markCSV} from './io/index.mjs';
 const $=id=>document.getElementById(id),canvas=$('canvas'),ctx=canvas.getContext('2d'),storageKey='curve-loom-workshop-v1';
 let h,doc,instanceId,segmentId,view={scale:1,x:0,y:0},drag=null;
+// Read-only bridge for the added ribbon & slot workshop: returns the exact
+// Curve Loom project bytes of the document currently open on this homepage
+// (same Save-project codec). The original workshop behavior is unchanged.
+export function currentProjectText(){return saveProject(h);}
+export function currentWorkshopIdentity(){return{instanceId,pathId:selected()?.path?.id??null,matrix:selected()?.instance?.matrix??null};}
 function status(text,error=false){$('status').textContent=text;$('status').classList.toggle('error',error)}
 function selected(){const instance=doc.instances.find(i=>i.id===instanceId),path=doc.paths.find(p=>p.id===instance?.path),segment=path?.segments.find(s=>s.id===segmentId);return{instance,path,segment};}
 function options(select,rows,current){select.replaceChildren(...rows.map(([id,name])=>{let o=document.createElement('option');o.value=id;o.textContent=name;return o}));if(rows.some(([id])=>id===current))select.value=current;return select.value;}
@@ -24,7 +29,7 @@ on('load','click',async()=>{let r=await fetch(`fixtures/${$('example').value}.js
 on('instance','change',()=>{instanceId=$('instance').value;segmentId=null;render()});on('segment','change',()=>{segmentId=$('segment').value;controlFields()});on('control','change',controlFields);
 on('move','click',()=>{const{path,segment}=selected();commit({op:'control',path:path.id,segment:segment.id,index:Number($('control').value),point:[Number($('cx').value),Number($('cy').value)]},'Source control moved; all instances and marks recomputed.');});
 on('split','click',()=>{let{path,segment}=selected(),ids=allIds(doc),left=nextId('segment',ids);ids.add(left);const right=nextId('segment',ids);commit({op:'split',path:path.id,segment:segment.id,t:Number($('split-t').value),left,right},'Cubic split exactly. Source-bound marks remain attached.');segmentId=right;render();});
-on('transform','click',()=>commit({op:'matrix',instance:instanceId,matrix:$('matrix').value.trim().split(/[\s,]+/).map(Number)},'Instance transformed. World distances recomputed.'));
+on('transform','click',()=>{commit({op:'matrix',instance:instanceId,matrix:$('matrix').value.trim().split(/[\s,]+/).map(Number)},'Instance transformed. World distances recomputed.');fitView();});
 on('rotate','click',()=>{const{instance}=selected(),m=affine({angle:Number($('angle').value),sx:Number($('sx').value),sy:Number($('sy').value)});commit({op:'matrix',instance:instanceId,matrix:compose(instance.matrix,m)});});
 on('mirror','click',()=>{const{instance}=selected();commit({op:'matrix',instance:instanceId,matrix:compose(instance.matrix,[-1,0,0,1,0,0])},'Instance mirrored; source orientation retained.');});
 on('clone','click',()=>{let{path,instance}=selected(),id=nextId('instance',allIds(doc)),m=[...instance.matrix];m[4]+=30;m[5]+=30;commit({op:'addInstance',path:path.id,id,matrix:m},'New affine instance shares the same editable source.');instanceId=id;render();});

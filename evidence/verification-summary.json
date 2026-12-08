@@ -1,0 +1,86 @@
+{
+  "canonical": {
+    "seamDeltaRad": -0.9020185510446928,
+    "seamDeltaDeg": -51.68185601736671,
+    "wireLength": 10.636294449711993,
+    "adopted": {
+      "role": "adopted-low-roll",
+      "accepted": true,
+      "installable": false,
+      "maxRollRate": 0.08480571455687747,
+      "maxSegment": 46,
+      "mfgCompliant": true,
+      "cutEdges": 4,
+      "maxW": 0.07995129142894924,
+      "maxH": 0.0074245804706545,
+      "fits": false,
+      "mesh": {
+        "ok": true,
+        "errors": [],
+        "vertexCount": 384,
+        "faceCount": 768,
+        "edgeCount": 1152,
+        "zeroAreaFaces": 0,
+        "minFaceArea": 0.00012881611987220192,
+        "signedVolume": 0.0072456201992522696
+      },
+      "rejectReasons": []
+    },
+    "contrast": {
+      "role": "contrast-slot-fit",
+      "accepted": true,
+      "installable": true,
+      "maxRollRate": 0.09524692708495161,
+      "maxSegment": 50,
+      "mfgCompliant": true,
+      "cutEdges": 4,
+      "maxW": 0.08,
+      "maxH": 0.002000000000000078,
+      "fits": true,
+      "mesh": {
+        "ok": true,
+        "errors": [],
+        "vertexCount": 384,
+        "faceCount": 768,
+        "edgeCount": 1152,
+        "zeroAreaFaces": 0,
+        "minFaceArea": 0.00012728868871698083,
+        "signedVolume": 0.007245953641604348
+      },
+      "rejectReasons": []
+    }
+  },
+  "badUncompensated": {
+    "accepted": false,
+    "maxRollRate": 8.82816461509429,
+    "rejectReasons": [
+      "制造不合规：由实际角点恢复的最大附加 roll 率 8.828164615 /mm（段 95，含 95→0 接头段）超过工单硬限 0.1（容差 1e-9）。"
+    ]
+  },
+  "badFrontBackSwap": {
+    "accepted": false,
+    "rejectReasons": [
+      "流形边校验失败：15 条无向边不是“两次反向”（共 1159 条边）。",
+      "材料角点对应关系破坏：4 条同角色纵向环接边缺失（如 ring95·k0→ring0·k0；ring95·k1→ring0·k1；ring95·k2→ring0·k2；ring95·k3→ring0·k3）；两个接头未接回同一材料方向，属正反面错接/半扭坏件。"
+    ],
+    "meshErrors": [
+      "流形边校验失败：15 条无向边不是“两次反向”（共 1159 条边）。",
+      "材料角点对应关系破坏：4 条同角色纵向环接边缺失（如 ring95·k0→ring0·k0；ring95·k1→ring0·k1；ring95·k2→ring0·k2；ring95·k3→ring0·k3）；两个接头未接回同一材料方向，属正反面错接/半扭坏件。"
+    ]
+  },
+  "B_with_gap_003": {
+    "accepted": true,
+    "installable": false,
+    "maxH": 0.002000000000000078,
+    "halfGap": 0.0015,
+    "rejectReasons": []
+  },
+  "A_with_reshaped_heights": {
+    "accepted": false,
+    "rejectReasons": [
+      "实体角点环心与当前工单重建的真实导线不符（最大偏差 2.239e-1 mm > 1e-9）；旧件不能冒充新导线。",
+      "实际角点恢复的材料法平面/正反面朝向异常（正交误差 4.03e-14，朝向误差 8.24e-2）；可能正反面错接。",
+      "制造不合规：由实际角点恢复的最大附加 roll 率 0.788029863 /mm（段 44，含 95→0 接头段）超过工单硬限 0.1（容差 1e-9）。"
+    ]
+  }
+}

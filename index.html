@@ -1,4 +1,4 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Curve Loom · Vector workshop</title><link rel="stylesheet" href="style.css"></head><body>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Curve Loom · Vector workshop</title><link rel="stylesheet" href="style.css"><link rel="stylesheet" href="ribbon.css"></head><body>
 <header><div class="brand"><span class="logo">∿</span><div><h1>Curve Loom</h1><p>A small workshop for living curves</p></div></div><div class="top-actions"><button id="undo">Undo</button><button id="redo">Redo</button><button id="save" class="primary">Save project</button><label class="button">Open project<input id="open" type="file" accept=".json,application/json"></label></div></header>
 <main><aside><section><span class="eyebrow">START WITH A SHAPE</span><div class="row"><select id="example"><option value="arches">Twin arches</option><option value="loop">Closed loop</option><option value="crossing">Crossing paths</option><option value="stationary">Stationary curve</option><option value="mirrored">Mirrored loop</option><option value="nonuniform">Stretched arch</option><option value="connected">Connected ribbon</option></select><button id="load">Load</button></div><p class="hint">Original synthetic examples. Loading starts a new document.</p></section>
 <section><span class="eyebrow">SOURCE & INSTANCE</span><label>Instance<select id="instance"></select></label><label>Cubic segment<select id="segment"></select></label><p id="lengths" class="readout"></p><div class="row"><button id="clone">New instance</button><button id="hide">Hide / show</button></div><label>Source stroke<input id="stroke" type="color" value="#305fd1"></label><div class="row"><label>Width<input id="width" type="number" value="2" min=".1" max="100" step=".1"></label><label>Fill<input id="fill" type="color" value="#dae5ff"></label><label class="check"><input id="filled" type="checkbox"> Fill</label></div><button id="style">Apply appearance</button></section>
@@ -7,4 +7,88 @@
 <div class="workbench"><div class="canvas-toolbar"><span class="eyebrow">WORLD COORDINATES</span><div class="row"><button id="fit">Fit</button><label>Zoom<select id="zoom"><option value="fit">Fit</option><option value=".5">50%</option><option value="1">100%</option><option value="2">200%</option></select></label><label class="check"><input id="handles" type="checkbox" checked> Handles</label></div></div><div class="canvas-wrap"><canvas id="canvas" width="920" height="600" aria-label="Editable vector curves"></canvas></div><div id="status" role="status">Opening workshop…</div><div id="hit" class="hit">Click a curve to read its continuous position.</div>
 <section class="new-source"><span class="eyebrow">NEW SOURCE PATH</span><label>Name<input id="new-name" value="My curve"></label><label>Four source control points (JSON)<textarea id="new-points" rows="2">[[20,200],[100,80],[200,300],[300,180]]</textarea></label><button id="add-path">Create cubic</button></section></div>
 <aside class="right"><section><span class="eyebrow">ATTACHED MARKS</span><p class="hint">A source mark follows its original parameter through splits. A world-distance mark follows actual arc distance after edits.</p><label>Source t on selected segment<input id="mark-t" type="number" value=".5" min="0" max="1" step=".01"></label><button id="mark-param">Attach source mark</button><label>World distance<input id="mark-distance" type="number" value="20" min="0" step=".1"></label><button id="mark-arc">Attach distance mark</button><div class="row"><label>Spacing<input id="spacing" type="number" value="25" min=".1"></label><button id="space-marks">Space marks</button></div><div id="marks"></div></section>
-<section><span class="eyebrow">TAKE YOUR WORK WITH YOU</span><button id="svg">Export vector SVG</button><button id="png">Export canvas PNG</button><button id="csv">Export mark CSV</button><label class="button">Import cubic SVG<input id="svg-open" type="file" accept=".svg,image/svg+xml"></label><p class="hint">SVG subset: absolute M/C/Z paths, local definitions/use, matrix transforms, six-digit colors. Unsupported content is rejected.</p><button id="fresh">Continue as fresh source</button><p id="history" class="hint"></p></section></aside></main><footer>Local browser workshop · geometry stays on your device</footer><script type="module" src="src/app.mjs"></script></body></html>
+<section><span class="eyebrow">TAKE YOUR WORK WITH YOU</span><button id="svg">Export vector SVG</button><button id="png">Export canvas PNG</button><button id="csv">Export mark CSV</button><label class="button">Import cubic SVG<input id="svg-open" type="file" accept=".svg,image/svg+xml"></label><p class="hint">SVG subset: absolute M/C/Z paths, local definitions/use, matrix transforms, six-digit colors. Unsupported content is rejected.</p><button id="fresh">Continue as fresh source</button><p id="history" class="hint"></p></section></aside></main>
+<section id="ribbon-lab" class="ribbon-lab" aria-labelledby="rl-title">
+  <div class="rl-head">
+    <div class="rl-head-text">
+      <span class="eyebrow">RIBBON &amp; ORIENTED SLOT · 闭合空间带材与定向卡槽</span>
+      <h2 id="rl-title">闭合空间带材与定向卡槽</h2>
+      <p class="hint rl-intro">用普通 Closed loop 闭线作导线：原首页选 <b>Closed loop → Load</b>，对 <code>loop-main</code> 应用矩阵 <code>.02 0 0 .01 0 0</code>，<b>Save project</b> 得到真实普通工程；在此选取该工程（经原校验与编辑重放得到可见 loop-main），再导入完整工作单。每原段按 t=j/24（j=0..23）采样，四段共 96 站，保留实例、矩阵与 lineage，不循环挪站。软件自动设计截面朝向与闭合所需额外转角：默认采用低最大附加 roll 的制造合规件，另构造一件 roll 更高但站37 槽口贴合的真实对照件。<b>制造合规</b>与<b>指定槽可安装</b>是两个独立结果。</p>
+    </div>
+    <div class="rl-head-actions">
+      <a class="button rl-receiver-link" href="ribbon.html" target="_blank" rel="noopener">独立收件校验页 ↗</a>
+    </div>
+  </div>
+  <div class="rl-grid-inputs">
+    <div class="rl-panel">
+      <span class="eyebrow">① 真实普通工程</span>
+      <div class="rl-file-row">
+        <label class="button rl-file-btn">选择 Save project 工程<input id="rl-project-file" type="file" accept=".json,application/json"></label>
+        <button id="rl-project-live" type="button">取用首页当前工程</button>
+        <button id="rl-project-sample" type="button">载入仓库本样工程</button>
+      </div>
+      <p id="rl-project-status" class="rl-status-line">尚未选择工程。必须来自原 Curve Loom 工程入口（Load loop → Apply matrix → Save project），不使用私有坐标或外部 capture。</p>
+    </div>
+    <div class="rl-panel">
+      <span class="eyebrow">② 工作单（观测 / 加工输入）</span>
+      <div class="rl-file-row">
+        <label class="button rl-file-btn">导入工作单 JSON<input id="rl-wo-file" type="file" accept=".json,application/json"></label>
+        <button id="rl-wo-sample" type="button">载入本样工作单</button>
+      </div>
+      <textarea id="rl-wo-text" class="rl-wo-text" spellcheck="false" placeholder="在此粘贴完整工作单 JSON（heights[96]、width、thickness、max_roll、slot）…"></textarea>
+      <div class="rl-file-row"><button id="rl-wo-apply" type="button">应用编辑后的工单并重建</button></div>
+      <p id="rl-wo-status" class="rl-status-line">工作单只含观测/加工输入，不含候选几何、相位或正确输出。改高度、制造线或槽口后都会重新核实际截线。</p>
+    </div>
+    <div class="rl-panel rl-panel-actions">
+      <span class="eyebrow">③ 构造与带材工程</span>
+      <button id="rl-build" class="primary rl-build-btn" type="button">构造两件真实实体</button>
+      <div class="rl-file-row">
+        <button id="rl-bundle-save" type="button" disabled>保存带材工程</button>
+        <label class="button rl-file-btn">打开带材工程<input id="rl-bundle-open" type="file" accept=".json,application/json"></label>
+      </div>
+      <div id="rl-build-status" class="rl-status-line" role="status">等待真实源工程与工作单。</div>
+      <p id="rl-adoption" class="rl-adoption"></p>
+      <div id="rl-log" class="rl-log" aria-live="polite"></div>
+    </div>
+  </div>
+  <div id="rl-empty" class="rl-empty">载入工程与工作单后，这里会显示自动采用件与真实对照件的实际实体、槽截面、roll 统计和下载入口。</div>
+  <div id="rl-results" class="rl-results" hidden>
+    <article class="rl-piece" id="rl-card-adopted">
+      <header class="rl-piece-head">
+        <div class="rl-piece-title"><h3 id="rl-a-title">自动采用件</h3><p class="rl-piece-sub" id="rl-a-sub"></p></div>
+        <div class="rl-badges"><span id="rl-a-mfg" class="badge badge-pending">制造校验中</span><span id="rl-a-install" class="badge badge-pending">槽安装未判</span></div>
+      </header>
+      <div class="rl-stats" id="rl-a-stats"></div>
+      <div class="rl-canvas-grid">
+        <figure class="rl-figure"><canvas id="rl-a-entity" width="1000" height="680" aria-label="自动采用件三维实体"></canvas><figcaption>实际实体 PNG：384 顶点 / 768 面；蓝=正面宽面 B+，琥珀=反面宽面 B−，红=站0 真实接头，绿=站37 槽口框与导线。</figcaption></figure>
+        <figure class="rl-figure"><canvas id="rl-a-section" width="1000" height="560" aria-label="自动采用件槽口截线"></canvas><figcaption>站37 最终实体实际三角与槽平面求交的真实截线，叠在同一毫米尺度槽框内。</figcaption></figure>
+      </div>
+      <div class="rl-downloads">
+        <button id="rl-a-dl-json" type="button">下载实际实体 JSON</button>
+        <button id="rl-a-dl-png" type="button">下载实体 PNG</button>
+        <button id="rl-a-dl-section" type="button">下载槽截面 PNG</button>
+      </div>
+      <div id="rl-a-table" class="rl-table-host"></div>
+      <pre id="rl-a-report" class="rl-report"></pre>
+    </article>
+    <article class="rl-piece" id="rl-card-contrast">
+      <header class="rl-piece-head">
+        <div class="rl-piece-title"><h3 id="rl-b-title">真实对照件</h3><p class="rl-piece-sub" id="rl-b-sub"></p></div>
+        <div class="rl-badges"><span id="rl-b-mfg" class="badge badge-pending">制造校验中</span><span id="rl-b-install" class="badge badge-pending">槽安装未判</span></div>
+      </header>
+      <div class="rl-stats" id="rl-b-stats"></div>
+      <div class="rl-canvas-grid">
+        <figure class="rl-figure"><canvas id="rl-b-entity" width="1000" height="680" aria-label="对照件三维实体"></canvas><figcaption>对照实体 PNG：同一源/工单/硬限内，在站37 对齐槽宽向，roll 更高但可入槽；顶点与画面与采用件不同。</figcaption></figure>
+        <figure class="rl-figure"><canvas id="rl-b-section" width="1000" height="560" aria-label="对照件槽口截线"></canvas><figcaption>对照件真实截线：矩形截面与槽框对齐，逐交点净空检查通过。</figcaption></figure>
+      </div>
+      <div class="rl-downloads">
+        <button id="rl-b-dl-json" type="button">下载实际实体 JSON</button>
+        <button id="rl-b-dl-png" type="button">下载实体 PNG</button>
+        <button id="rl-b-dl-section" type="button">下载槽截面 PNG</button>
+      </div>
+      <div id="rl-b-table" class="rl-table-host"></div>
+      <pre id="rl-b-report" class="rl-report"></pre>
+    </article>
+  </div>
+</section>
+<footer>Local browser workshop · geometry stays on your device · 闭合带材与卡槽全部本地计算</footer><script type="module" src="src/app.mjs"></script><script type="module" src="src/ribbon/ui.mjs"></script></body></html>

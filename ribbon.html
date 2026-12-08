@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Curve Loom · 独立收件校验 · 闭合带材与定向卡槽</title>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="ribbon.css">
+</head>
+<body class="rc-body">
+<header>
+  <div class="brand"><span class="logo">∿</span><div><h1>Curve Loom · 独立收件</h1><p>只选实体文件 + 本次工作单；从内嵌原工程重放并独立重验</p></div></div>
+  <div class="top-actions"><a class="button" href="index.html">← 返回普通首页</a></div>
+</header>
+<main class="rc-main">
+  <section class="rc-inputs panel">
+    <span class="eyebrow">收件输入（两项，缺一不可）</span>
+    <div class="rc-file-row">
+      <label class="button rc-file-btn">① 选择实体 JSON（curve-loom-ribbon/1）<input id="rc-entity" type="file" accept=".json,application/json"></label>
+      <label class="button rc-file-btn">② 选择本次工作单 JSON<input id="rc-wo" type="file" accept=".json,application/json"></label>
+    </div>
+    <div class="rc-actions-row"><button id="rc-verify" class="primary" type="button">重新独立校验</button><button id="rc-show-retained" type="button" disabled>查看保留的可入槽件</button></div>
+    <div id="rc-status" class="rc-status" role="status">请选择实体文件与本次工作单。工作单是接收者当前输入，不会用实体内嵌旧工单覆盖。</div>
+    <div class="rc-badges">
+      <span id="rc-mfg" class="badge badge-pending">制造状态：未校验</span>
+      <span id="rc-install" class="badge badge-pending">槽安装：未判定</span>
+      <span id="rc-retain" class="badge badge-pending">保留件：无</span>
+    </div>
+    <p class="hint">校验链：内嵌原 Curve Loom 工程 → 原校验/编辑重放 → 参数身份（instance/matrix/4 段 lineage/ t=j/24）→ 当前工单 96 站真实导线 → 384 有限顶点 / 768 面 / 边两次反向 / 正体积 → 角点恢复宽厚、正反面与全部 96 段 roll（含 95→0）→ 用当前工单槽切真实三角并逐交点判净空。不依赖生产页缓存、文件名、passed、截图或预报数。</p>
+  </section>
+  <section class="rc-view">
+    <div class="panel rc-canvas-card">
+      <div class="rc-card-head"><h2 id="rc-entity-title">实际实体（来自所送文件顶点/面）</h2><div class="rc-downloads">
+        <button id="rc-dl-entity" type="button" disabled>下载实体 JSON（所收字节）</button>
+        <button id="rc-dl-png" type="button" disabled>下载实体 PNG</button>
+        <button id="rc-dl-section" type="button" disabled>下载槽截面 PNG</button>
+      </div></div>
+      <canvas id="rc-entity-canvas" width="1000" height="680" aria-label="所收实体三维渲染"></canvas>
+      <p class="hint" id="rc-entity-caption">尚未渲染。被拒绝的文件不会清空已接受保留件的真实画布与下载字节。</p>
+    </div>
+    <div class="panel rc-canvas-card">
+      <div class="rc-card-head"><h2>本次工单槽口 · 真实截线</h2></div>
+      <canvas id="rc-section-canvas" width="1000" height="560" aria-label="槽口真实截线"></canvas>
+    </div>
+    <div class="panel">
+      <span class="eyebrow">独立校验报告</span>
+      <div id="rc-points" class="rl-table-host"></div>
+      <pre id="rc-report" class="rl-report rc-report-empty">等待实体与工作单…</pre>
+    </div>
+  </section>
+</main>
+<footer>Independent receiver · no production cache · all verification recomputed in this page</footer>
+<script type="module" src="src/ribbon/receiver.mjs"></script>
+</body>
+</html>
