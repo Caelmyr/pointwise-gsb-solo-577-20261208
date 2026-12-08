@@ -1,0 +1,44 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="icon" href="data:,"><title>Curve Loom · 实体收件复核与冷开续作</title><link rel="stylesheet" href="style.css"><link rel="stylesheet" href="solid.css"></head><body>
+<header><div class="brand"><span class="logo">∿</span><div><h1>Curve Loom · 实体收件台</h1><p>独立复核两件真实实体 / 物理切规 · 390px 可冷开续作</p></div></div><div class="top-actions"><a class="button" href="index.html">← 返回普通首页</a></div></header>
+<main class="rc-main">
+  <section class="rc-card rc-conditions">
+    <span class="eyebrow">本页当前校验条件（不以文件内缓存为准）</span>
+    <div class="row">
+      <label>体积 ≥ mm³<input id="rc-v" type="number" value="12" step="0.1"></label>
+      <label>侧壁 ≤ mm²<input id="rc-w" type="number" value="37" step="0.1"></label>
+      <label>面 ≤<input id="rc-f" type="number" value="864" step="1"></label>
+    </div>
+    <div class="row">
+      <label>切高 z (0&lt;z&lt;3)<input id="rc-z" type="number" value="1.3125" step="0.0001"></label>
+      <label>量规点 x<input id="rc-px" type="number" value="1.35" step="0.01"></label>
+      <label>量规点 y<input id="rc-py" type="number" value="1.05" step="0.01"></label>
+      <button id="rc-rerun" class="primary">按本页条件重新复核</button>
+    </div>
+    <div id="rc-status" class="hit">收件页就绪。</div>
+  </section>
+
+  <section class="rc-card">
+    <span class="eyebrow">冷开续作 · 保存的普通实体工程包</span>
+    <label class="button rc-file-btn">打开 curve-loom-solid-project.json<input id="bundle-open" type="file" accept=".json,application/json"></label>
+    <p class="hint">全新上下文（含 390px 宽）打开后，从包内普通 Curve Loom 工程重建两个真实端口，重算封壳/朝向/体积/侧壁并重新切规；可下载包内原采用件，内容一致。</p>
+    <div id="bundle-actions" hidden><button id="bundle-download-adopted">下载包内原采用件 JSON（逐字一致）</button></div>
+    <div id="bundle-reports"></div>
+  </section>
+
+  <section class="rc-card">
+    <span class="eyebrow">独立收件 · 仅选择两件实体 JSON</span>
+    <label class="button rc-file-btn">选择 adopted 与 comparison 两个实体文件（可多选）<input id="entity-open" type="file" accept=".json,application/json" multiple></label>
+    <p class="hint">逐件：解析格式 → 从内嵌普通工程重放并重建 48+48 真实端口与参数身份 → 核对端环/固定 864 面连接/每边两次反向/全局正向体积 → 用实际顶点重算体积与 768 侧面面积 → 按本页硬限判定 → 从实际三角网重切并查点。坏对应件、缺口件、坏数据一律明确拒收；拒收不影响已接收合格件。</p>
+    <div id="inbox-list"></div>
+  </section>
+
+  <section class="rc-card">
+    <span class="eyebrow">来件真实切规 SVG 配对核验</span>
+    <label class="button rc-file-btn">选择一个或多个切规 SVG<input id="svg-open" type="file" accept=".svg,image/svg+xml" multiple></label>
+    <p class="hint">只接受 Curve Loom 切规子集：绝对 M/L/Z 真实路径、mm 尺度（width/height 与 viewBox 跨度一致）、切高与单位元数据；未知元素/坏数据拒绝。可把另一合法实体的同高切规手动配给当前实体，配对不一致会拒收。</p>
+    <div id="svg-list"></div>
+  </section>
+</main>
+<footer>Curve Loom 实体收件台 · 原生 HTML/CSS/JS · 几何与核验均在本机浏览器完成</footer>
+<script type="module" src="src/solid/check-page.mjs"></script>
+</body></html>

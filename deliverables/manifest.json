@@ -1,0 +1,206 @@
+{
+  "generatedBy": "tools/build-deliverables.mjs using src/solid kernel (same code as index.html / solid.html)",
+  "mandatedSequence": {
+    "example": "loop",
+    "steps": [
+      "Load Closed loop",
+      "matrix loop-main .02 0 0 .01 0 0",
+      "New instance (instance-1)",
+      "matrix instance-1 0 .02 -.01 0 0 0"
+    ],
+    "instances": [
+      {
+        "id": "loop-main",
+        "matrix": [
+          0.02,
+          0,
+          0,
+          0.01,
+          0,
+          0
+        ],
+        "visible": true,
+        "path": "loop"
+      },
+      {
+        "id": "instance-1",
+        "matrix": [
+          0,
+          0.02,
+          -0.01,
+          0,
+          0,
+          0
+        ],
+        "visible": true,
+        "path": "loop"
+      }
+    ]
+  },
+  "selection": {
+    "bottomInstanceId": "loop-main",
+    "topInstanceId": "instance-1",
+    "bottomSample0": [
+      2,
+      0
+    ],
+    "bottomSample12": [
+      0,
+      1
+    ],
+    "topSample0": [
+      0,
+      2
+    ],
+    "topSample12": [
+      -1,
+      0
+    ]
+  },
+  "adopted": {
+    "id": "curve-loom-adopted-deliverable577",
+    "parameter": {
+      "family": "curve-loom-belly-loft-v1",
+      "belliness": 0.368,
+      "law": "R_kj = C_k + (1 + s*sin(pi*k/8)) * (L_kj - C_k); L = (1-k/8)P_bottom + (k/8)P_top"
+    },
+    "metrics": {
+      "volume": 18.452861906327314,
+      "wall": 30.611319982789336,
+      "faces": 864,
+      "vertices": 434,
+      "edges": 1296,
+      "minFaceArea": 0.024883444053450735
+    },
+    "queryAtDemo": {
+      "x": 1.35,
+      "y": 1.05,
+      "distance": 0.2191351361912922,
+      "boundary": false,
+      "inside": true,
+      "rule": "ray-cast on real section loop"
+    },
+    "layerCuts": [
+      {
+        "z": 1.27,
+        "segments": 96,
+        "loopPoints": 96,
+        "area": 5.905835143868318
+      },
+      {
+        "z": 1.3125,
+        "segments": 96,
+        "loopPoints": 96,
+        "area": 5.89139596864985
+      },
+      {
+        "z": 1.5,
+        "segments": 48,
+        "loopPoints": 48,
+        "area": 5.86409391428647
+      }
+    ],
+    "verifyOk": true,
+    "verifyErrors": []
+  },
+  "comparison": {
+    "id": "curve-loom-comparison-deliverable577",
+    "parameter": {
+      "family": "curve-loom-belly-loft-v1",
+      "belliness": 0,
+      "law": "R_kj = C_k + (1 + s*sin(pi*k/8)) * (L_kj - C_k); L = (1-k/8)P_bottom + (k/8)P_top"
+    },
+    "metrics": {
+      "volume": 12.598183232998961,
+      "wall": 25.522555112048206,
+      "faces": 864,
+      "vertices": 434,
+      "edges": 1296,
+      "minFaceArea": 0.018186721111680338
+    },
+    "queryAtDemo": {
+      "x": 1.35,
+      "y": 1.05,
+      "distance": 0.2850438562747846,
+      "boundary": false,
+      "inside": false,
+      "rule": "ray-cast on real section loop"
+    },
+    "layerCuts": [
+      {
+        "z": 1.27,
+        "segments": 96,
+        "loopPoints": 96,
+        "area": 3.237621045258972
+      },
+      {
+        "z": 1.3125,
+        "segments": 96,
+        "loopPoints": 96,
+        "area": 3.214559491830915
+      },
+      {
+        "z": 1.5,
+        "segments": 48,
+        "loopPoints": 48,
+        "area": 3.1334929520442563
+      }
+    ],
+    "verifyOk": true,
+    "verifyErrors": []
+  },
+  "delta": {
+    "volumeAdoptedMinusLean": 5.854678673328353,
+    "wallAdoptedMinusLean": 5.08876487074113
+  },
+  "demonstration": {
+    "z": 1.3125,
+    "x": 1.35,
+    "y": 1.05,
+    "adopted": {
+      "inside": true,
+      "boundary": false,
+      "distance": 0.2191351361912922,
+      "area": 5.89139596864985,
+      "segments": 96
+    },
+    "comparison": {
+      "inside": false,
+      "boundary": false,
+      "distance": 0.2850438562747846,
+      "area": 3.214559491830915,
+      "segments": 96
+    },
+    "split": true
+  },
+  "negatives": {
+    "badCorrespondenceVerifyOk": false,
+    "badCorrespondenceErrors": [
+      "top ring vertex 0 differs from real port parameter 0",
+      "top ring vertex 1 differs from real port parameter 1",
+      "top ring vertex 2 differs from real port parameter 2",
+      "top ring vertex 3 differs from real port parameter 3",
+      "top ring vertex 4 differs from real port parameter 4",
+      "top ring vertex 5 differs from real port parameter 5",
+      "…and 42 more ring/center mismatches",
+      "Fails the page hard limits: volume 5.376809 < < 12; wall 26.792957 <= 37; faces 864<=864."
+    ],
+    "wrongGaugePairVerifyOk": false,
+    "wrongGaugeErrors": [
+      "Gauge SVG path does not match the section re-cut from this entity’s actual triangles (wrong entity or forged/older gauge)."
+    ],
+    "wrongSvgParsedEntity": "curve-loom-adopted-deliverable577",
+    "loopsMatchAdoptedVsWrong": false
+  },
+  "files": [
+    "ordinary-project.json",
+    "solid-adopted.json",
+    "solid-comparison.json",
+    "gauge-adopted-z1.3125.svg",
+    "gauge-comparison-z1.3125.svg",
+    "curve-loom-solid-project.json",
+    "bad-correspondence.json",
+    "wrong-gauge-paired-to-adopted.svg",
+    "manifest.json"
+  ]
+}

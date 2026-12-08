@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-12.022360679774998 -12.022360679774998 24.044721359549996 24.044721359549996">
+<defs>
+<path id="loop" data-name="Loop" d="M 100 0 C 100 55.22847498307936 55.22847498307936 100 0 100 C -55.22847498307936 100 -100 55.22847498307936 -100 0 C -100 -55.22847498307936 -55.22847498307936 -100 0 -100 C 55.22847498307936 -100 100 -55.22847498307936 100 0 Z" data-segments="[{&quot;id&quot;:&quot;loop-s1&quot;,&quot;lineage&quot;:{&quot;root&quot;:&quot;loop-s1&quot;,&quot;range&quot;:[0,1]}},{&quot;id&quot;:&quot;loop-s2&quot;,&quot;lineage&quot;:{&quot;root&quot;:&quot;loop-s2&quot;,&quot;range&quot;:[0,1]}},{&quot;id&quot;:&quot;loop-s3&quot;,&quot;lineage&quot;:{&quot;root&quot;:&quot;loop-s3&quot;,&quot;range&quot;:[0,1]}},{&quot;id&quot;:&quot;loop-s4&quot;,&quot;lineage&quot;:{&quot;root&quot;:&quot;loop-s4&quot;,&quot;range&quot;:[0,1]}}]" fill="#e6edfc" stroke="#305fd1" stroke-width="2"/>
+</defs>
+<use id="loop-main" href="#loop" transform="matrix(0.02 0 0 0.01 0 0)" visibility="visible"/>
+<use id="instance-1" href="#loop" transform="matrix(0 0.02 -0.01 0 0 0)" visibility="visible"/>
+<metadata id="curve-loom-marks">[]</metadata>
+</svg>

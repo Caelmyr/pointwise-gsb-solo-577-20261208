@@ -5,8 +5,10 @@ import {sourceReference,markLabels,spacedMarks} from './attachments/index.mjs';
 import {history,replay,execute,undo,redo,apply} from './edit/index.mjs';
 import {draw,pick,world,fit,controlHit} from './view/index.mjs';
 import {saveProject,openProject,download,canvasPNG,exportSVG,importSVG,markCSV} from './io/index.mjs';
+import {mountSolidWorkshop} from './solid/workshop.mjs';
 const $=id=>document.getElementById(id),canvas=$('canvas'),ctx=canvas.getContext('2d'),storageKey='curve-loom-workshop-v1';
 let h,doc,instanceId,segmentId,view={scale:1,x:0,y:0},drag=null;
+const solidWorkshop=mountSolidWorkshop({getDoc:()=>doc,getOrdinaryProject:()=>JSON.parse(saveProject(h))});
 function status(text,error=false){$('status').textContent=text;$('status').classList.toggle('error',error)}
 function selected(){const instance=doc.instances.find(i=>i.id===instanceId),path=doc.paths.find(p=>p.id===instance?.path),segment=path?.segments.find(s=>s.id===segmentId);return{instance,path,segment};}
 function options(select,rows,current){select.replaceChildren(...rows.map(([id,name])=>{let o=document.createElement('option');o.value=id;o.textContent=name;return o}));if(rows.some(([id])=>id===current))select.value=current;return select.value;}

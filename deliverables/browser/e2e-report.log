@@ -1,0 +1,62 @@
+[e2e] ordinary page loaded; initial status: Twin arches loaded. Click a curve or move a handle.
+[e2e] loaded loop; instance= loop-main
+[e2e] matrix1 applied; field= 0.02 0 0 0.01 0 0
+[e2e] cloned; matrix field= 0.02 0 0 0.01 30 30
+[e2e] matrix2 applied; field= 0 0.02 -0.01 0 0 0
+[e2e] saved ordinary project download
+[e2e] exported ordinary SVG download
+[e2e] LIVE BUILD {
+ "status": "已从当前普通工程重建：实例顺序 loop-main→z=0、instance-1→z=3；软件自动采用「自动采用 · 规范化折中鼓腹件」（V=18.4529 mm³，侧壁 30.6113 mm²），并生成真实对照件。",
+ "role": "adopted",
+ "a": {
+  "v": 18.452861906327314,
+  "w": 30.611319982789336,
+  "id": "curve-loom-adopted-621ba05b"
+ },
+ "c": {
+  "v": 12.598183232998961,
+  "w": 25.522555112048206,
+  "id": "curve-loom-comparison-621ba05b"
+ },
+ "demo": {
+  "z": 1.3125,
+  "x": 1.35,
+  "y": 1.05,
+  "adopted": {
+   "inside": true,
+   "boundary": false,
+   "distance": 0.2191351361912922,
+   "area": 5.89139596864985,
+   "segments": 96
+  },
+  "comparison": {
+   "inside": false,
+   "boundary": false,
+   "distance": 0.2850438562747846,
+   "area": 3.214559491830915,
+   "segments": 96
+  },
+  "split": true
+ },
+ "hit": "采用件 · z=1.3125 · 查点 (1.350000, 1.050000) → 在内 IN · 到真实截线最近距离 0.219135136 mm · 截线 96 段 / 面积 5.891396 mm²",
+ "metrics": "当前查看：自动采用 · 规范化折中鼓腹件\n      有向体积 18.452862 mm³（≥ 12）\n      侧壁三角面积 30.611320 mm²（≤ 37，仅 768 侧面）\n      面数 864/864 · 顶点 434 · 真实边 1296（每条两次反向）· 整体翻转 否\n      最小面面积 2.488e-2"
+}
+[e2e] adopted click hit: 采用件 · z=1.3125 · 查点 (1.349951, 1.049985) → 在内 IN · 到真实截线最近距离 0.219183193 mm · 截线 96 段 / 面积 5.891396 mm²
+[e2e] comparison click hit: 对照件 · z=1.3125 · 查点 (1.349964, 1.049958) → 在外 OUT · 到真实截线最近距离 0.284989654 mm · 截线 96 段 / 面积 3.214559 mm²
+[e2e] all browser downloads saved
+[e2e] after upper matrix change: {
+  id: 'curve-loom-adopted-b5a452ce',
+  v: 18.488501128548677,
+  status: '已从当前普通工程重建：实例顺序 loop-main→z=0、instance-1→z=3；软件自动采用「自动采用 · 规范化折中鼓腹件」（V=18.4885 mm³，侧壁 30.8134 mm²），并生成真实对照件。'
+} before id curve-loom-adopted-621ba05b
+[e2e] bundle cold-open pass text: ✓ 冷开续作复核通过：两件均从真实源/顶点/切规重算一致 保存会话：硬限 V≥12 / W≤37；切高 z=1.3125；查点 (1.35,1.05)；选择 adopted 自动采用 · 规范化折中鼓腹件curve-loom-adopted-deliverable577 ✓ 复核通过 · cur
+[e2e] inbox two entities pass
+[e2e] correct svg pairing passes
+[e2e] wrong pairing result: ✗ 明确拒收 · curve-loom-adopted-deliverable577（adopted）重算：体积 18.452862 mm³ · 侧壁 30.611320 mm² · 864 面 · 1296 边z=1.3125 真实重切：96 段 · 面积 5.891396 mm² · 闭环 96 点查点 (1.35,1.05)：在内 IN · 距截线 0.219135136 mm来件 SVG：z=1.3125 · 96 路径点 · 
+[e2e] bad correspondence rejection snippet: 来件文件：solid-adopted.json 自动采用 · 规范化折中鼓腹件curve-loom-adopted-deliverable577 ✓ 复核通过 · curve-loom-adopted-deliverable577（adopted）重算：体积 18.452862 mm³ · 侧壁 30.611320 mm² · 864 面 · 1296 边z=1.3125 真实重切：96 段 · 面积 5.891396 mm² · 闭环 96 点查点 (1.35,1.05)：在内 IN · 距截线 0.219135136 mm 真实实体固定投影 真实三角截线切规（点击可查点） 下载该实体 JSON来件文件：solid-comparison.json 真实对照 · 最少侧壁料线性母线段curve-loom-comparison-deliverable577 ✓ 复核通过 · curve-lo
+[e2e] accepted pass cards still present: 2
+[e2e] rewritten wrong gauge rejected
+[e2e] browser entity verify A: true []
+[e2e] browser entity verify C: true []
+[e2e] PNG sizes A/C: 38132 40953 differ: true
+[e2e] ALL E2E CHECKS PASSED

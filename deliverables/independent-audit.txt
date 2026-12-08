@@ -1,0 +1,8 @@
+adopted: V=18.452862 (record 18.452862) W=30.611320 (record 30.611320)
+  independent cut rawSegs=96 loops=1 mainLoopPts=96 P inside=true (expect true) d=0.219135
+  SVG z=1.3125 unit=mm pts=96 P inside=true d=0.219135 svgMatchesIndependentLoop=true
+comparison: V=12.598183 (record 12.598183) W=25.522555 (record 25.522555)
+  independent cut rawSegs=96 loops=1 mainLoopPts=96 P inside=false (expect false) d=0.285044
+  SVG z=1.3125 unit=mm pts=96 P inside=false d=0.285044 svgMatchesIndependentLoop=true
+bad-correspondence independent V=5.376809 W=26.792957
+INDEPENDENT AUDIT PASSED
